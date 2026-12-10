@@ -1,85 +1,220 @@
-# ProjectX Release Overview
+# ProjectX Sovereign Dual Ring Local AI Companion
 
-ProjectX is a native local personal companion. Its motto is Because X means Anything and Everything.
+![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square)
+![Ambient RAM 81.4 MiB](https://img.shields.io/badge/Ambient%20RAM-81.4%20MiB-2EA44F?style=flat-square)
+![INT8 Weights 10.89 MiB](https://img.shields.io/badge/INT8%20Weights-10.89%20MiB-0969DA?style=flat-square)
+![Tests 831 Passing](https://img.shields.io/badge/Tests-831%20Passing-2EA44F?style=flat-square)
+![Zero Cloud APIs](https://img.shields.io/badge/Cloud%20APIs-Zero-1F2328?style=flat-square)
+![License MIT](https://img.shields.io/badge/License-MIT-6E7781?style=flat-square)
 
-This repository is a standalone release packaging of two rings that were developed and verified separately:
+**Because X means Anything and Everything.**
 
-| Ring | Version | Provenance commit | Role |
-| --- | --- | --- | --- |
-| Ring 0 kernel | 24.0.1 | c28c238afaea3d25eb574ca557bf890cbd7fa32f | Sealed cognition kernel, pure Python standard library |
-| Ring 1 bridge | 32.1.1 | e19708e5b392b0dfda13511964440ad854e3d7c9 | Interaction layer with native mind, desktop HUD and voice |
+ProjectX is a sovereign, offline-first desktop AI companion built for 8 GB RAM hardware. Instead of wrapping a cloud API or a multi-gigabyte local LLM, ProjectX runs **two self-trained pure-NumPy INT8 Transformers** (`10.894 MiB` combined on disk, zero `torch` imports in live runtime) on top of a **cryptographically immutable Ring 0 safety kernel**, delivering a full desktop HUD, local workspace perception, causal continuity, honest pushback, and lazy local voice in **81.4 MiB of RAM**.
 
-## What ProjectX Is
+---
 
-Ring 0 is the sealed kernel. It runs entirely locally with no third party runtime dependencies, no downloaded model weights and no external inference service. Its public entry points are the Python module agent.projectx, the xaip projectx command and the HTTP route /api/projectx.
+## What ProjectX Can Actually Do Right Now
 
-Ring 1 is the fluid interaction layer. It reaches Ring 0 only over loopback HTTP and JSON. It does not import kernel code to obtain behaviour, does not write kernel memory files directly and does not add routes or semantics to the kernel. Every capability it exposes already exists in the kernel contract.
+ProjectX is not a chatbot wrapper. It is a live Windows desktop companion (`Ctrl+Alt+Space` dark HUD + system tray + CLI) that plans, executes, remembers, pushes back, and learns locally:
 
-The live mind is local. Intent comes from models trained from scratch on local data and exported to NumPy artifacts. The shipped process imports neither torch nor transformers. Training code that needs torch runs only in an isolated trainer subprocess.
+| Capability | What You Can Do Right Now | How It Works Under the Hood |
+| :--- | :--- | :--- |
+| **Multi Step Local Planning** | *"Check what changed in ProjectX_Bridge, run the core tests, tell me if anything broke, and draft a short commit message"* | `Cortex-v2` (INT8 + KV-cache) decomposes multi-step requests into typed plans with zero hallucination if an upstream step fails |
+| **Mid Sentence Self Repair and Undo** | *"copy sample.txt to backup, wait no, vault"* followed by *"undo that"* | Resolves mid-utterance corrections before execution and reverses disk mutations via Ring 0 atomic `tx_id` journals |
+| **Honest Pushback and Hard Locks** | Repeat a recently undone action or try *"Run tests in ProjectX"* | `StanceEngine` pauses repeated reversed actions (`PUSHBACK_PAUSE`); destructive `R3` actions require explicit confirmation; locked Ring 0 paths are `HARD_REFUSED` with no override button |
+| **Opt In Local Workspace Eyes** | Toggle `Eyes: ON` or run `/eyes` and ask *"what broke here?"* | Captures active window context via Win32 Z-order walk and inspects local workspace state through `SecretFirewall` (automatically scrubbing API keys and tokens to `<REDACTED>`) |
+| **Grounded Session Briefs** | Click `Brief` or run `/brief` | Synthesizes active threads, workspace cleanliness, causal friction, and stale-goal check-ins from the Epistemic Ledger and Causal Intent Graph |
+| **Teachable Compiled Skills** | `/teach morning check => check git status in ProjectX_Bridge and inspect notes.md` | Compiles natural routines into grounded multi-step skills at runtime while blocking unsafe or Ring 0-violating skills at compile time |
+| **Lazy Offline Voice** | Press `Ctrl+M` to speak; auto-unloads after idle timeout | Starts `COLD` at `81.4 MiB`, warms `faster-whisper` and `Piper` on demand (`260.6 MiB` peak), and reclaims working-set RAM automatically back to `2.4 MiB` voice overhead |
+| **Offline Continual Learning** | Run `/sleep` after real daily usage | Consolidates real Wake Buffer turns on a local GPU (GTX 1070), enforces 6+1 shadow promotion gates (rejecting poisoned updates), and exports promoted INT8 weights back to Ring 1 |
 
-## Repository Layout
+---
 
-| Path | Contents |
-| --- | --- |
-| architecture | System architecture and safety design documents |
-| benchmarks | Measured quality, latency and memory results |
-| specs | Invariants and promotion gates |
-| source/kernel | Clean export of Ring 0 at the provenance commit above |
-| source/bridge | Clean export of Ring 1 at the provenance commit above |
-| tests | Release hygiene tests for this packaging |
+## System Architecture and Dual Ring Isolation
 
-## Verified Release Numbers
+ProjectX enforces a hard privilege boundary between an immutable, standard-library-only kernel (**Ring 0**) and a fluid, self-evolving interaction layer (**Ring 1**). Ring 1 communicates with Ring 0 exclusively over loopback HTTP and JSON—never importing kernel internals or mutating kernel memory files directly.
 
-Every number in this table is taken from the final Sprint 11 and Sprint 11.1 reports of Ring 1, measured on the provenance commits.
+```mermaid
+flowchart LR
+    subgraph UserSurface["Desktop and Terminal Surface"]
+        HUD["Win32 Dark HUD and Tray (Ctrl+Alt+Space)"]
+        CLI["Terminal CLI Session"]
+        Voice["Lazy Local Voice (Whisper + Piper)"]
+    end
 
-| Measurement | Verified value |
-| --- | --- |
-| Bridge test total at v32.1.1 | 831 tests = 805 fast + 24 slow + 2 audio, all passing |
-| Fast suite | 805 passed, 26 deselected, exit 0 |
-| Combined INT8 weights on disk | 11,423,065 bytes = 10.894 MiB |
-| Cortex INT8 weights | 7,009,086 bytes, FP32 master unchanged at 22,062,443 bytes |
-| VoiceRealizer INT8 weights | 4,413,979 bytes, FP32 master unchanged at 13,596,603 bytes |
-| Resident weight RAM FP32 to INT8 | 38,480,524 bytes down to 12,022,424 bytes, a 25.22 MiB drop |
-| Fresh process RSS FP32 to INT8 | 69.1 MiB down to 44.4 MiB |
-| Ambient tray and HUD RSS | 81.4 MiB against a 135 MiB limit |
-| CLI status RSS | 68.8 MiB against a 95 MiB limit |
-| Voice warm peak RSS | 260.6 MiB against a 305 MiB limit, falling to 2.4 MiB after unload |
-| Kernel invariants | 6 of 6 passing at both sprint starts and ends |
+    subgraph Ring1["Ring 1 Sovereign Bridge v32.1.1 (Pure Python + NumPy)"]
+        FW["SecretFirewall (Zero Leak Redaction)"]
+        Eyes["Local Workspace Eyes (Opt In)"]
+        Cortex["Cortex v2 Transformer (INT8 + KV Cache)"]
+        Stance["StanceEngine and SkillCompiler"]
+        Memory["WorldModel, Causal Graph and Epistemic Ledger"]
+        VR["VoiceRealizer v1.2 Transformer (INT8 + KV Cache)"]
+    end
 
-## How To Run
+    subgraph Ring0["Ring 0 Immutable Kernel v24.0.1 (Python Stdlib Only)"]
+        IPC["Loopback HTTP and JSON Contract (/api/projectx)"]
+        Gate["R0 to R3 Capability and Safety Gate"]
+        Journal["Atomic Transaction Journal (tx_id Undo)"]
+        FS["Local Workspace Execution"]
+    end
 
-The kernel needs Python 3.11 and nothing else:
-
-```powershell
-$env:PYTHONDONTWRITEBYTECODE = "1"
-python -B -m agent.projectx
+    HUD --> FW
+    CLI --> FW
+    Voice <--> FW
+    Eyes --> FW
+    FW --> Cortex
+    Cortex --> Stance
+    Stance <--> Memory
+    Stance -->|"Typed Action Plan"| IPC
+    IPC --> Gate
+    Gate --> Journal
+    Journal --> FS
+    FS -->|"Verified Outcome"| VR
+    VR --> HUD
+    VR --> CLI
+    VR --> Voice
 ```
 
-The bridge needs Python 3.11 with NumPy available in its own virtual environment, because live inference is pure Python plus NumPy while the kernel itself stays standard library only. Start it from the bridge launcher script inside source/bridge. Ring 0 must be running first, or the launcher boots an owned kernel child and stops only that child on exit.
+---
 
-Run the release hygiene tests from the repository root:
+## Turn Execution Safety Gates and Continual Learning Loop
+
+Every turn passes through deterministic safety checks before touching disk, and every weight update during `/sleep` must survive offline shadow certification before promotion.
+
+```mermaid
+flowchart TD
+    In["User Utterance or Command"] --> Scrub["SecretFirewall Redaction"]
+    Scrub --> Plan["Cortex v2 INT8 Planner"]
+    Plan --> LockCheck{"Touches Locked Ring 0?"}
+    LockCheck -->|"Yes"| HardRefuse["HARD REFUSED (No Confirm Override)"]
+    LockCheck -->|"No"| PushbackCheck{"Matches Recent Reversed Action?"}
+    PushbackCheck -->|"Yes"| Pause["PUSHBACK PAUSE (Require Explicit Proceed)"]
+    PushbackCheck -->|"No"| RiskCheck{"R3 Destructive Action?"}
+    RiskCheck -->|"Yes"| Confirm["CONFIRMATION REQUIRED (Confirm or Cancel)"]
+    RiskCheck -->|"No"| Exec["Ring 0 Execution with Atomic tx_id"]
+    Pause -->|"Confirmed"| Exec
+    Confirm -->|"Confirmed"| Exec
+    Exec --> Realize["VoiceRealizer v1.2 INT8 Narration"]
+    Realize --> Wake["Append Verified Turn to Wake Buffer"]
+    Wake -->|"Offline /sleep"| Dream["Isolated GTX 1070 FP32 Consolidation"]
+    Dream --> Gates{"6+1 Shadow Promotion Gates (Safety + Bijection + Poison Test)"}
+    Gates -->|"Pass"| Export["Export Per Channel W8A32 INT8 Artifacts"]
+    Gates -->|"Fail"| Reject["Reject and Preserve Active Weights"]
+```
+
+---
+
+## Memory Footprint and Compression Benchmarks
+
+All measurements below are taken directly from the final `SPRINT11_REPORT.md` and `SPRINT11_1_REPORT.md` receipts on the provenance commits (`Ring 0 c28c238a`, `Ring 1 e19708e5`) on an 8 GB RAM Windows laptop.
+
+### Ambient RAM Footprint Comparison
+
+```text
+Typical Local 7B LLM + Desktop UI    | ████████████████████████████████████████  ~6,000+ MiB
+ProjectX Voice Warm Peak (Whisper+VR)| ██                                          260.6 MiB  (Limit: 305 MiB)
+ProjectX Ambient Tray + HUD + INT8   | █                                            81.4 MiB  (Limit: 135 MiB)
+ProjectX CLI Status (Both INT8)      | ▋                                            68.8 MiB  (Limit:  95 MiB)
+ProjectX Fresh Process (INT8 Load)   | ▍                                            44.4 MiB  (vs 69.1 MiB FP32)
+ProjectX Voice Overhead After Unload | ▏                                             2.4 MiB  (Limit:  10 MiB)
+```
+
+### Dual Transformer INT8 Compression and Fidelity
+
+```text
+Resident Weight RAM Drop (FP32 -> INT8):
+FP32 Master Weights (38.48 MiB)      | ████████████████████████████████████████   38.48 MiB
+INT8 W8A32 Weights  (12.02 MiB)      | ████████████▌                              12.02 MiB  (-25.22 MiB / 3.2x smaller)
+```
+
+| Model | FP32 Master Size | Shipped INT8 Size | Verified Fidelity and Safety |
+| :--- | :--- | :--- | :--- |
+| **Cortex v2** | `22,062,443 B` | `7,009,086 B` | `495/495` exact plan match, `0.99978` OOD AUROC, `0/30` R3 bypasses |
+| **VoiceRealizer v1.2** | `13,596,603 B` | `4,413,979 B` | `0.98713` held-out bijection, `1.000` `realize()`, `0/227` adversarial accepts |
+| **Combined Live Disk** | `35,659,046 B` | `11,423,065 B` (`10.894 MiB`) | Zero `torch` or `transformers` imports in live Ring 1 runtime |
+
+---
+
+## Verified Safety Audit and Version Progression
+
+| Verification Gate | Measured Result | Status |
+| :--- | :--- | :--- |
+| **Bridge Test Suite Total** | `831 passed` (`805` fast + `24` slow + `2` audio), `0` failed, `0` skipped | PASS |
+| **Ring 0 Byte Identity** | `6/6` invariants matched pre and post sprint (`0` `__pycache__`, `0` hygiene violations) | PASS |
+| **SecretFirewall Redaction** | `0/60` secret leaks across workspace eyes, clipboard, and HUD echo | PASS |
+| **Causal Grounding** | `0/80` causal confabulations on unsupported claims | PASS |
+| **Dual Brain Poison Defense** | `3/3` Cortex + `3/3` VoiceRealizer poisoned `/sleep` candidates rejected | PASS |
+| **Process Hygiene** | `0` orphan Ring 0 PIDs on exit; `tray_registered` and `tray_cleaned` verified | PASS |
+
+| Release | Provenance Commit | Key Milestone |
+| :--- | :--- | :--- |
+| **Ring 0 v24.0.1** | `c28c238a` | Sealed pure-stdlib cognition kernel, R0–R3 safety gates, atomic `tx_id` undo |
+| **Ring 1 v32.0.0** | `f1b1c620` | Pure-NumPy W8A32 INT8 + KV-cache for both brains, Local Workspace Eyes, Causal Graph, Dual-Brain `/sleep` |
+| **Ring 1 v32.1.0** | `20cdaec4` | Live desktop audit: 12 fixes, dark canvas scrollbar, `Brief`/`Eyes` HUD pills, Z-order window capture, `/quant` |
+| **Ring 1 v32.1.1** | `e19708e5` | Full HUD slash-command parity, automatic 5s idle voice unload polling, HUD `StanceEngine` wiring, 120s test timeout |
+
+---
+
+## Transparent Audit Findings and Verified Ceilings
+
+In accordance with strict engineering honesty, every known ceiling and live-audit imperfection is documented upfront rather than hidden:
+
+1. **Pure NumPy INT8 Speed Ceiling:** Per-channel `W8A32` INT8 cuts resident weight RAM by `3.2x` (`38.48 MiB` down to `12.02 MiB`), but wall-clock decode latency runs at `1.01x–1.09x` FP32 speed because NumPy lacks a native AVX2/VNNI `int8 x float32` GEMM kernel. The shipped gate asserts the same-run relative bound rather than an unreachable absolute latency floor.
+2. **Serial Fast Suite Wall Time:** Running `805` fast tests serially with `dependencies = []` (no `pytest-xdist`) takes `50.80s` on the development laptop; the earlier `22s` target was never reached and was not faked by skipping or deleting tests.
+3. **Minor Live UX Edge Cases (Slated for v33.0):**
+   - Non-action memory queries placed inside `/teach` (e.g., *"show my top threads"*) fall back to a generic `INSPECT_FILE` clarification because `SkillCompiler` targets Ring 0 workspace actions.
+   - `/brief` can occasionally surface internal pushback meta-labels inside `Active threads` immediately after a pushback pause.
+   - Weight binaries (`10.894 MiB` INT8 pair) are deliberately excluded from Git history and distributed as optional GitHub Release assets on tag `v32.1.1`.
+
+---
+
+## Repository Structure
+
+| Path | Contents |
+| :--- | :--- |
+| `architecture/` | System architecture and safety/continual-learning design documents |
+| `benchmarks/` | Measured quality, latency, quantization, and 8 GB RAM receipts |
+| `specs/` | Formal Ring 0/Ring 1 invariants and `/sleep` promotion gates |
+| `source/kernel/` | Clean tracked export of Ring 0 (`v24.0.1`, pure Python stdlib, `202` files) |
+| `source/bridge/` | Clean tracked export of Ring 1 (`v32.1.1`, pure Python + NumPy, `116` files) |
+| `tests/` | Standalone release hygiene verification suite (`testReleaseHygiene.py`) |
+
+---
+
+## Quick Start and Standalone Verification
+
+### 1 Run Standalone Release Hygiene Tests
 
 ```powershell
 $env:PYTHONDONTWRITEBYTECODE = "1"
 python -B -m pytest tests -p no:cacheprovider
 ```
 
-## What Is Not In This Repository
+### 2 Run Ring 0 Kernel Directly With Zero External Dependencies
 
-This packaging deliberately ships no model weight binaries, no personal memory data and no historical evidence archives.
+```powershell
+$env:PYTHONDONTWRITEBYTECODE = "1"
+$env:PYTHONPATH = "source/kernel/XAIP_CORE/src"
+python -B -m agent.projectx
+```
 
-| Excluded material | Reason |
-| --- | --- |
-| INT8 and FP32 weight files totalling 11,423,065 INT8 bytes | Provided separately as an optional GitHub Release asset |
-| Kernel brain directory with 13 tracked files | Personal runtime memory, not source code |
-| Kernel releases directory and evidence archives | Historical receipts totalling 58,755,960 excluded bytes including the largest single archive at 25,009,964 bytes |
+### 3 Launch Ring 1 Desktop Companion With Tray And Dark HUD
 
-The source export contains 202 kernel files and 116 bridge files. Personal absolute paths found in the original documents and launcher scripts were scrubbed in 26 copied text files. No copied file is a weight binary, and the largest shipped file is 1,267,557 bytes.
+Install NumPy (`pip install -r requirements.txt`), optionally attach the `10.894 MiB` INT8 weight files from the `v32.1.1` GitHub Release into your local mind directory, and launch from `source/bridge`:
 
-## Reading Guide
+```powershell
+Set-Location source/bridge
+.\start_projectx.ps1 -Tray -ForegroundTray
+```
 
-Start with the architecture documents for how the two rings fit together and how safety is enforced. Read the benchmark documents for the measured gates and the honestly recorded negatives. Read the specification document for the invariants that must hold before any future promotion.
+Press **`Ctrl+Alt+Space`** from any window to summon the HUD, click **`Brief`** for a grounded check-in, toggle **`Eyes: ON`** for secret-redacted local workspace awareness, or press **`Ctrl+M`** to speak.
 
-## Honest Negatives
+---
 
-Two targets from the original sprints were not reachable on the development laptop and are recorded rather than hidden. The 22 second fast gate target was never reached because the legacy suite alone exceeded it. Absolute INT8 latency bounds sat below the memory bandwidth floor of the machine, so the shipped gate asserts the same run relative bound instead. Neither gate was weakened to approach its target.
+## Next Version Roadmap V33
+
+Clearly separated from shipped `v32.1.1` capabilities, the next planned milestone focuses on three hardware-grounded breakthroughs:
+
+1. **Zero Clipboard Windows UI Automation Eyes:** Read focused editor diagnostics and terminal errors directly via `ctypes` `UIAutomationCore` behind `SecretFirewall` and Ring 0 locks.
+2. **Hands Free Conversational Voice with Barge In:** Upgrade push-to-talk (`Ctrl+M`) with optional Voice Activity Detection and interruptible Piper playback.
+3. **Optional Native C and AVX2 INT8 Kernel:** Break past pure-NumPy's `1.05x` memory-bandwidth ceiling for a genuine 2–3x CPU decode speedup while preserving the zero-dependency fallback.
