@@ -1,0 +1,25 @@
+........................................................................ [  0%]
+......................E
+=================================== ERRORS ====================================
+_ ERROR at teardown of test_byte_limit_is_strict_and_uses_actual_file_lengths _
+ProjectX authored fixture retirement refused: ValueError: physical byte budget would be exceeded before evidence write
+=========================== short test summary info ===========================
+ERROR tests/test_monorepo_hygiene.py::test_byte_limit_is_strict_and_uses_actual_file_lengths
+!!!!!!!!! Interrupted: ProjectX retained fixture needs parent review !!!!!!!!!!
+94 passed, 1 error in 26.12s
+FINISH_GATE_TRACEBACK_BEGIN
+Traceback (most recent call last):
+  File "Documents\ProjectX\XAIP_CORE\tests\conftest.py", line 572, in <module>
+    result = finish_gate_scratch(options.run_root, preexisting=options.preexisting,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Documents\ProjectX\XAIP_CORE\tests\conftest.py", line 497, in finish_gate_scratch
+    retire_fixture(pytest_root, [path], run / EVIDENCE_NAME,
+  File "Documents\ProjectX\XAIP_CORE\tests\conftest.py", line 264, in retire_fixture
+    return _archive_and_retire(paths, {path: path.name for path in paths}, evidence_tar,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "Documents\ProjectX\XAIP_CORE\tests\conftest.py", line 227, in _archive_and_retire
+    _reserve(project_root, 0 if evidence.exists() else 1, growth)
+  File "Documents\ProjectX\XAIP_CORE\tests\conftest.py", line 83, in _reserve
+    raise ValueError("physical byte budget would be exceeded before evidence write")
+ValueError: physical byte budget would be exceeded before evidence write
+FINISH_GATE_TRACEBACK_END

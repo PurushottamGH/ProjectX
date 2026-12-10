@@ -1,0 +1,908 @@
+{
+  "created_utc": "2026-11-19T17:42:29Z",
+  "final_dom": {
+    "busy": false,
+    "conversation": "rev17-browser-owner-session",
+    "correction": "keep originals",
+    "dialogue": "Request failedProjectX companion\n{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}Request failedProjectX companion\n{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        ",
+    "evidence_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+    "health": "\u25cf HMAC verified \u00b7 cycle 0",
+    "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+    "last_undo": null,
+    "mode": "execute",
+    "result_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+    "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+    "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+    "undo_disabled": true
+  },
+  "passed": false,
+  "schema": "projectx-phase40-rev18-dev-chrome-diagnostic-v1",
+  "steps": [
+    {
+      "after": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "",
+        "dialogue": "Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMAND\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"construction_candidates\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"counterfactual\": {\n    \"broken_imports\": [],\n    \"created_paths\": [\n      \"PreviewCopies/sample.txt\"\n    ],\n    \"estimated_byte_delta\": 22,\n    \"moved_paths\": [],\n    \"predicted_state\": {\n      \"audit_files\": [],\n      \"code_dependencies\": {\n        \"keep.py\": {\n          \"independent\": true,\n          \"local\": []\n        }\n      },\n      \"directories\": [\n        \"PreviewCopies\",\n        \"VoiceCopies\"\n      ],\n      \"excluded_paths\": [\n        \"keep.py\",\n        \"private.txt\"\n      ],\n      \"files\": {\n        \"PreviewCopies/sample.txt\": {\n          \"category\": \"docs\",\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        },\n        \"keep.py\": {\n          \"category\": \"code\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363302,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82\",\n          \"size\": 10\n        },\n        \"private.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363301,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44\",\n          \"size\": 25\n        },\n        \"sample.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363300,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        }\n      },\n      \"project_roots\": [],\n      \"root\": \"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\n      \"root_identity\": {\n        \"inode\": 2251799814073954,\n        \"volume\": 251063870\n      },\n      \"schema\": \"projectx-workspace-v1\",\n      \"table_schemas\": {}\n    },\n    \"prediction_hash\": \"5380f19552223c19634d550a49f3d71df47626516f6c2abc265b5296bafa3c6c\",\n    \"preserved_exclusions\": [\n      \"keep.py\",\n      \"private.txt\"\n    ],\n    \"quarantined_paths\": [],\n    \"risk_score\": 0.002,\n    \"safe\": true,\n    \"schema\": \"projectx-counterfactual-v1\",\n    \"status\": \"safe\",\n    \"valid_imports\": [],\n    \"violations\": []\n  },\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"The plan is ready for review. 1 local actions are proposed.\",\n    \"style\": {\n      \"",
+        "evidence_text": "{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMAND\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"construction_candidates\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"counterfactual\": {\n    \"broken_imports\": [],\n    \"created_paths\": [\n      \"PreviewCopies/sample.txt\"\n    ],\n    \"estimated_byte_delta\": 22,\n    \"moved_paths\": [],\n    \"predicted_state\": {\n      \"audit_files\": [],\n      \"code_dependencies\": {\n        \"keep.py\": {\n          \"independent\": true,\n          \"local\": []\n        }\n      },\n      \"directories\": [\n        \"PreviewCopies\",\n        \"VoiceCopies\"\n      ],\n      \"excluded_paths\": [\n        \"keep.py\",\n        \"private.txt\"\n      ],\n      \"files\": {\n        \"PreviewCopies/sample.txt\": {\n          \"category\": \"docs\",\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        },\n        \"keep.py\": {\n          \"category\": \"code\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363302,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82\",\n          \"size\": 10\n        },\n        \"private.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363301,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44\",\n          \"size\": 25\n        },\n        \"sample.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363300,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        }\n      },\n      \"project_roots\": [],\n      \"root\": \"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\n      \"root_identity\": {\n        \"inode\": 2251799814073954,\n        \"volume\": 251063870\n      },\n      \"schema\": \"projectx-workspace-v1\",\n      \"table_schemas\": {}\n    },\n    \"prediction_hash\": \"5380f19552223c19634d550a49f3d71df47626516f6c2abc265b5296bafa3c6c\",\n    \"preserved_exclusions\": [\n      \"keep.py\",\n      \"private.txt\"\n    ],\n    \"quarantined_paths\": [],\n    \"risk_score\": 0.002,\n    \"safe\": true,\n    \"schema\": \"projectx-counterfactual-v1\",\n    \"status\": \"safe\",\n    \"valid_imports\": [],\n    \"violations\": []\n  },\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"The plan is ready for review. 1 local actions are proposed.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": tru",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "plan",
+        "result_text": "The plan is ready for review. 1 local actions are proposed.",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+        "undo_disabled": true
+      },
+      "before": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "",
+        "dialogue": "",
+        "evidence_text": "",
+        "health": "Checking brain authentication\u2026",
+        "last_task": null,
+        "last_undo": null,
+        "mode": "plan",
+        "result_text": "Ready for your project.",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+        "undo_disabled": true
+      },
+      "label": "preview-plan",
+      "results": [
+        {
+          "descriptor": {
+            "mode": "plan",
+            "text": "Copy \"sample.txt\" into \"PreviewCopies\"."
+          },
+          "path": "/api/projectx",
+          "request": {
+            "headers": {
+              "Content-Type": "application/json",
+              "Referer": "",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+              "X-XAIP-Token": "<redacted>",
+              "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Windows\""
+            },
+            "method": "POST",
+            "postData": "{\"conversation_id\":\"rev17-browser-owner-session\",\"root_dir\":\"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\"text\":\"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\"mode\":\"plan\",\"companion\":true}",
+            "url": "http://127.0.0.1:62493/api/projectx"
+          },
+          "response": {
+            "headers": {
+              "Cache-Control": "no-store",
+              "Connection": "close",
+              "Content-Length": "9308",
+              "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; media-src blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+              "Content-Type": "application/json; charset=utf-8",
+              "Date": "Thu, 19 Nov 2026 17:42:31 GMT",
+              "Referrer-Policy": "no-referrer",
+              "Server": "XAIPCommandDeck",
+              "X-Content-Type-Options": "nosniff"
+            },
+            "status": 200,
+            "url": "http://127.0.0.1:62493/api/projectx"
+          },
+          "sequence": 8,
+          "server_body": {
+            "capability": {
+              "bin": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "count_reliability": 0.0,
+              "evidence": [],
+              "key": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "n": 0,
+              "observations": 0,
+              "p": 0.5,
+              "posterior_p": 0.5,
+              "posterior_uncertainty": 0.28867513459481287,
+              "scope": {
+                "combination": "novel",
+                "corrected_failure": false,
+                "domain": "projectx",
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "scope_status": "unseen",
+              "shrinkage": 0.0,
+              "succ": 0,
+              "supported": false,
+              "uncertainty": 0.28867513459481287
+            },
+            "classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "construction_candidates": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "counterfactual": {
+              "broken_imports": [],
+              "created_paths": [
+                "PreviewCopies/sample.txt"
+              ],
+              "estimated_byte_delta": 22,
+              "moved_paths": [],
+              "predicted_state": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "PreviewCopies",
+                  "VoiceCopies"
+                ],
+                "excluded_paths": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "files": {
+                  "PreviewCopies/sample.txt": {
+                    "category": "docs",
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  },
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110149732984800,
+                      "inode": 1970324837363302,
+                      "mtime_ns": 1795110149732984800,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110149732984800,
+                      "inode": 1970324837363301,
+                      "mtime_ns": 1795110149732984800,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110149732984800,
+                      "inode": 1970324837363300,
+                      "mtime_ns": 1795110149732984800,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "project_roots": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+                "root_identity": {
+                  "inode": 2251799814073954,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "table_schemas": {}
+              },
+              "prediction_hash": "5380f19552223c19634d550a49f3d71df47626516f6c2abc265b5296bafa3c6c",
+              "preserved_exclusions": [
+                "keep.py",
+                "private.txt"
+              ],
+              "quarantined_paths": [],
+              "risk_score": 0.002,
+              "safe": true,
+              "schema": "projectx-counterfactual-v1",
+              "status": "safe",
+              "valid_imports": [],
+              "violations": []
+            },
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "The plan is ready for review. 1 local actions are proposed.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence": [],
+            "evidence_ids": [],
+            "evidence_refs": [],
+            "goal_refs": [],
+            "identity": "ProjectX",
+            "intent": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "clarification": null,
+              "conditions": [],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "entities": [
+                "sample.txt"
+              ],
+              "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+              "schema": "projectx-intent-v1",
+              "self_model_features": {
+                "action_count": 1,
+                "combination": "novel",
+                "condition_count": 0,
+                "corrected_failure": false,
+                "plan_found": true,
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "source_freshness": "fresh",
+              "unsupported": []
+            },
+            "motto": "Because X means Anything and Everything.",
+            "native_plan": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "intent": {
+                "actions": [
+                  {
+                    "copy_requested": true,
+                    "depends_on": [],
+                    "enabled": true,
+                    "exclusions": [],
+                    "id": "action_1",
+                    "kind": "organize",
+                    "moves": {
+                      "sample.txt": "PreviewCopies/sample.txt"
+                    },
+                    "paths": [
+                      "sample.txt"
+                    ],
+                    "span": [
+                      0,
+                      38
+                    ]
+                  }
+                ],
+                "clarification": null,
+                "conditions": [],
+                "constraints": {
+                  "copy_paths": [
+                    "sample.txt"
+                  ],
+                  "exclude": [],
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "preserve_backups": true,
+                  "preserve_python_names": true,
+                  "rename_allowed": false
+                },
+                "entities": [
+                  "sample.txt"
+                ],
+                "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+                "schema": "projectx-intent-v1",
+                "self_model_features": {
+                  "action_count": 1,
+                  "combination": "novel",
+                  "condition_count": 0,
+                  "corrected_failure": false,
+                  "plan_found": true,
+                  "source_freshness": "fresh",
+                  "task_family": "organize"
+                },
+                "source_freshness": "fresh",
+                "unsupported": []
+              },
+              "preconditions": [],
+              "schema": "projectx-task-plan-v1",
+              "task_id": "f8ea392c212f4dc4ba0451342595ab98",
+              "verification": [
+                "contained paths",
+                "source hashes",
+                "independent effects"
+              ]
+            },
+            "plan": {
+              "actions": [
+                {
+                  "after_sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "after_size": 22,
+                  "destination": "PreviewCopies/sample.txt",
+                  "kind": "copy",
+                  "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "size": 22,
+                  "source": "sample.txt"
+                }
+              ],
+              "before": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "VoiceCopies"
+                ],
+                "duplicates": [],
+                "files": {
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110149732984800,
+                      "inode": 1970324837363302,
+                      "mtime_ns": 1795110149732984800,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110149732984800,
+                      "inode": 1970324837363301,
+                      "mtime_ns": 1795110149732984800,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110149732984800,
+                      "inode": 1970324837363300,
+                      "mtime_ns": 1795110149732984800,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "organization_score": 0.0,
+                "project_roots": [],
+                "reference_scan_complete": true,
+                "referenced_files": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+                "root_identity": {
+                  "inode": 2251799814073954,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "state_hash": "7a7bcbd4b4f74cd2b41e1884f07b0c8879b07b403bc7afd5f0d8e710b507ea0e"
+              },
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false,
+                "selected_paths": [
+                  "sample.txt"
+                ]
+              },
+              "created_directories": [
+                "PreviewCopies"
+              ],
+              "options": {
+                "deduplicate": false,
+                "remove_junk": false,
+                "repair_python": false
+              },
+              "outputs": {},
+              "patches": {},
+              "plan_hash": "27707c90130e22bb63593084559f92a658066d7e01ee3aa9585782d097cbfd4b",
+              "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+              "root_identity": {
+                "inode": 2251799814073954,
+                "volume": 251063870
+              },
+              "schema": "projectx-file-plan-v1",
+              "summary": {
+                "action_count": 1,
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "quarantined": 0,
+                "repair_applied": false,
+                "repair_unavailable": false
+              }
+            },
+            "remembered_rules": [],
+            "request_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+            "resources": {
+              "analysis_seconds": 0.0,
+              "candidates": 0,
+              "companion_decision_seconds": 0.006552699996973388,
+              "companion_excluded_action_checkpoint_seconds": 0.10766290000174195,
+              "companion_turn_seconds_before_checkpoint": 0.11421559999871533,
+              "cost_accounting_complete": true,
+              "elapsed_seconds": 0.05900140000449028,
+              "guest_steps": 0,
+              "observed_bytes": 57,
+              "observed_files": 3,
+              "planning_seconds": 0.056861400000343565,
+              "relational_vm_steps": 0,
+              "search_applicable": false,
+              "search_seconds": 0.0,
+              "table_processing_steps": 0
+            },
+            "response": "The plan is ready for review. 1 local actions are proposed.",
+            "result": [],
+            "schema": "projectx-task-result-v1",
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "status": "planned",
+            "success": true,
+            "task_id": "f8ea392c212f4dc4ba0451342595ab98",
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "tx_id": null,
+            "unsupported_preferences": [],
+            "verified_success": false
+          }
+        }
+      ]
+    },
+    {
+      "after": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "",
+        "dialogue": "Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMAND\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"construc",
+        "evidence_text": "{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "teach meaning: sketches => selector: .txt files",
+        "undo_disabled": true
+      },
+      "before": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "",
+        "dialogue": "Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMAND\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"construction_candidates\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"counterfactual\": {\n    \"broken_imports\": [],\n    \"created_paths\": [\n      \"PreviewCopies/sample.txt\"\n    ],\n    \"estimated_byte_delta\": 22,\n    \"moved_paths\": [],\n    \"predicted_state\": {\n      \"audit_files\": [],\n      \"code_dependencies\": {\n        \"keep.py\": {\n          \"independent\": true,\n          \"local\": []\n        }\n      },\n      \"directories\": [\n        \"PreviewCopies\",\n        \"VoiceCopies\"\n      ],\n      \"excluded_paths\": [\n        \"keep.py\",\n        \"private.txt\"\n      ],\n      \"files\": {\n        \"PreviewCopies/sample.txt\": {\n          \"category\": \"docs\",\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        },\n        \"keep.py\": {\n          \"category\": \"code\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363302,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82\",\n          \"size\": 10\n        },\n        \"private.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363301,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44\",\n          \"size\": 25\n        },\n        \"sample.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363300,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        }\n      },\n      \"project_roots\": [],\n      \"root\": \"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\n      \"root_identity\": {\n        \"inode\": 2251799814073954,\n        \"volume\": 251063870\n      },\n      \"schema\": \"projectx-workspace-v1\",\n      \"table_schemas\": {}\n    },\n    \"prediction_hash\": \"5380f19552223c19634d550a49f3d71df47626516f6c2abc265b5296bafa3c6c\",\n    \"preserved_exclusions\": [\n      \"keep.py\",\n      \"private.txt\"\n    ],\n    \"quarantined_paths\": [],\n    \"risk_score\": 0.002,\n    \"safe\": true,\n    \"schema\": \"projectx-counterfactual-v1\",\n    \"status\": \"safe\",\n    \"valid_imports\": [],\n    \"violations\": []\n  },\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"The plan is ready for review. 1 local actions are proposed.\",\n    \"style\": {\n      \"",
+        "evidence_text": "{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMAND\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"construction_candidates\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"counterfactual\": {\n    \"broken_imports\": [],\n    \"created_paths\": [\n      \"PreviewCopies/sample.txt\"\n    ],\n    \"estimated_byte_delta\": 22,\n    \"moved_paths\": [],\n    \"predicted_state\": {\n      \"audit_files\": [],\n      \"code_dependencies\": {\n        \"keep.py\": {\n          \"independent\": true,\n          \"local\": []\n        }\n      },\n      \"directories\": [\n        \"PreviewCopies\",\n        \"VoiceCopies\"\n      ],\n      \"excluded_paths\": [\n        \"keep.py\",\n        \"private.txt\"\n      ],\n      \"files\": {\n        \"PreviewCopies/sample.txt\": {\n          \"category\": \"docs\",\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        },\n        \"keep.py\": {\n          \"category\": \"code\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363302,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82\",\n          \"size\": 10\n        },\n        \"private.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363301,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44\",\n          \"size\": 25\n        },\n        \"sample.txt\": {\n          \"category\": \"docs\",\n          \"identity\": {\n            \"ctime_ns\": 1795110149732984800,\n            \"inode\": 1970324837363300,\n            \"mtime_ns\": 1795110149732984800,\n            \"volume\": 251063870\n          },\n          \"sha256\": \"14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73\",\n          \"size\": 22\n        }\n      },\n      \"project_roots\": [],\n      \"root\": \"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\n      \"root_identity\": {\n        \"inode\": 2251799814073954,\n        \"volume\": 251063870\n      },\n      \"schema\": \"projectx-workspace-v1\",\n      \"table_schemas\": {}\n    },\n    \"prediction_hash\": \"5380f19552223c19634d550a49f3d71df47626516f6c2abc265b5296bafa3c6c\",\n    \"preserved_exclusions\": [\n      \"keep.py\",\n      \"private.txt\"\n    ],\n    \"quarantined_paths\": [],\n    \"risk_score\": 0.002,\n    \"safe\": true,\n    \"schema\": \"projectx-counterfactual-v1\",\n    \"status\": \"safe\",\n    \"valid_imports\": [],\n    \"violations\": []\n  },\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"The plan is ready for review. 1 local actions are proposed.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": tru",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "The plan is ready for review. 1 local actions are proposed.",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "teach meaning: sketches => selector: .txt files",
+        "undo_disabled": true
+      },
+      "label": "teaching-execute",
+      "results": [
+        {
+          "descriptor": {
+            "mode": "execute",
+            "text": "teach meaning: sketches => selector: .txt files"
+          },
+          "path": "/api/projectx",
+          "request": {
+            "headers": {
+              "Content-Type": "application/json",
+              "Referer": "",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+              "X-XAIP-Token": "<redacted>",
+              "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Windows\""
+            },
+            "method": "POST",
+            "postData": "{\"conversation_id\":\"rev17-browser-owner-session\",\"root_dir\":\"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\"text\":\"teach meaning: sketches => selector: .txt files\",\"mode\":\"execute\",\"companion\":true}",
+            "url": "http://127.0.0.1:62493/api/projectx"
+          },
+          "response": {
+            "headers": {
+              "Cache-Control": "no-store",
+              "Connection": "close",
+              "Content-Length": "2403",
+              "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; media-src blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+              "Content-Type": "application/json; charset=utf-8",
+              "Date": "Thu, 19 Nov 2026 17:42:32 GMT",
+              "Referrer-Policy": "no-referrer",
+              "Server": "XAIPCommandDeck",
+              "X-Content-Type-Options": "nosniff"
+            },
+            "status": 200,
+            "url": "http://127.0.0.1:62493/api/projectx"
+          },
+          "sequence": 10,
+          "server_body": {
+            "answer_parts": [
+              {
+                "act": "teaching",
+                "commitment_ids": [],
+                "epistemic_status": "unverified",
+                "evidence_ids": [
+                  "MEANING|01cf1ee9c7ce5629"
+                ],
+                "facts": [],
+                "question": "teach meaning: sketches => selector: .txt files",
+                "source_observations": [],
+                "source_paths": [],
+                "status": "taught",
+                "success": true,
+                "task_id": null,
+                "text": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+                "tx_id": null,
+                "type": "TEACHING_CONSTRUCTION",
+                "undo_id": null,
+                "verified_success": false
+              }
+            ],
+            "canonical_template": "selector: .txt files",
+            "classification": {
+              "acts": [
+                {
+                  "act": "teaching",
+                  "interpreted_text": "teach meaning: sketches => selector: .txt files",
+                  "text": "teach meaning: sketches => selector: .txt files",
+                  "type": "TEACHING_CONSTRUCTION"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence_ids": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "evidence_refs": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "example_template": "sketches",
+            "goal_refs": [],
+            "kind": "selector",
+            "meaning_id": "MEANING|01cf1ee9c7ce5629",
+            "phrase_id": "MEANING|01cf1ee9c7ce5629",
+            "resources": {
+              "companion_decision_seconds": 0.0006349999966914766,
+              "companion_excluded_action_checkpoint_seconds": 0.0,
+              "companion_turn_seconds_before_checkpoint": 0.0006349999966914766
+            },
+            "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+            "selector": {
+              "extensions": [
+                ".txt"
+              ],
+              "workspace": true
+            },
+            "slots": [],
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "state_hash": "5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b",
+            "status": "taught",
+            "stored": true,
+            "success": true,
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "teaching",
+                  "interpreted_text": "teach meaning: sketches => selector: .txt files",
+                  "text": "teach meaning: sketches => selector: .txt files",
+                  "type": "TEACHING_CONSTRUCTION"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "validated": true,
+            "verified_success": false
+          }
+        }
+      ]
+    },
+    {
+      "after": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "",
+        "dialogue": "Request failedProjectX companion\n{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMA",
+        "evidence_text": "{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "Request did not satisfy the bounded brain contract",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+        "undo_disabled": true
+      },
+      "before": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "",
+        "dialogue": "Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMAND\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"construc",
+        "evidence_text": "{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+        "undo_disabled": true
+      },
+      "label": "copy-execute",
+      "results": [
+        {
+          "descriptor": {
+            "mode": "execute",
+            "text": "Copy sketches into \"BrowserCopies\" and keep originals."
+          },
+          "path": "/api/projectx",
+          "request": {
+            "headers": {
+              "Content-Type": "application/json",
+              "Referer": "",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+              "X-XAIP-Token": "<redacted>",
+              "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Windows\""
+            },
+            "method": "POST",
+            "postData": "{\"conversation_id\":\"rev17-browser-owner-session\",\"root_dir\":\"C:\\\\Users\\\\Example\\\\Documents\\\\ProjectX\\\\.phase34-tmp\\\\phase40-rev18-dev\\\\diag-selected\",\"text\":\"Copy sketches into \\\"BrowserCopies\\\" and keep originals.\",\"mode\":\"execute\",\"companion\":true}",
+            "url": "http://127.0.0.1:62493/api/projectx"
+          },
+          "response": {
+            "headers": {
+              "Cache-Control": "no-store",
+              "Connection": "close",
+              "Content-Length": "94",
+              "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; media-src blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+              "Content-Type": "application/json; charset=utf-8",
+              "Date": "Thu, 19 Nov 2026 17:42:32 GMT",
+              "Referrer-Policy": "no-referrer",
+              "Server": "XAIPCommandDeck",
+              "X-Content-Type-Options": "nosniff"
+            },
+            "status": 400,
+            "url": "http://127.0.0.1:62493/api/projectx"
+          },
+          "sequence": 12,
+          "server_body": {
+            "message": "Request did not satisfy the bounded brain contract",
+            "status": "invalid_request"
+          }
+        }
+      ]
+    },
+    {
+      "after": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "keep originals",
+        "dialogue": "Request failedProjectX companion\n{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}Request failedProjectX companion\n{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        ",
+        "evidence_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+        "undo_disabled": true
+      },
+      "before": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "keep originals",
+        "dialogue": "Request failedProjectX companion\n{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        \"interpreted_text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"text\": \"Copy \\\"sample.txt\\\" into \\\"PreviewCopies\\\".\",\n        \"type\": \"ACTION_OR_LIFECYCLE_COMMA",
+        "evidence_text": "{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "Request did not satisfy the bounded brain contract",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+        "undo_disabled": true
+      },
+      "label": "correction",
+      "results": [
+        {
+          "descriptor": {
+            "correction_text": "keep originals"
+          },
+          "path": "/api/correct",
+          "request": {
+            "headers": {
+              "Content-Type": "application/json",
+              "Referer": "",
+              "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+              "X-XAIP-Token": "<redacted>",
+              "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+              "sec-ch-ua-mobile": "?0",
+              "sec-ch-ua-platform": "\"Windows\""
+            },
+            "method": "POST",
+            "postData": "{\"task_id\":\"f8ea392c212f4dc4ba0451342595ab98\",\"correction_text\":\"keep originals\"}",
+            "url": "http://127.0.0.1:62493/api/correct"
+          },
+          "response": {
+            "headers": {
+              "Cache-Control": "no-store",
+              "Connection": "close",
+              "Content-Length": "131",
+              "Content-Security-Policy": "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'self'; media-src blob:; base-uri 'none'; frame-ancestors 'none'; form-action 'self'",
+              "Content-Type": "application/json; charset=utf-8",
+              "Date": "Thu, 19 Nov 2026 17:42:33 GMT",
+              "Referrer-Policy": "no-referrer",
+              "Server": "XAIPCommandDeck",
+              "X-Content-Type-Options": "nosniff"
+            },
+            "status": 200,
+            "url": "http://127.0.0.1:62493/api/correct"
+          },
+          "sequence": 13,
+          "server_body": {
+            "clarification": "Select a retained task id before correcting its outcome.",
+            "status": "clarification_required",
+            "success": false
+          }
+        }
+      ]
+    },
+    {
+      "after": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "keep originals",
+        "dialogue": "Request failedProjectX companion\n{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}Request failedProjectX companion\n{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        ",
+        "evidence_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+        "undo_disabled": true
+      },
+      "before": {
+        "busy": false,
+        "conversation": "rev17-browser-owner-session",
+        "correction": "keep originals",
+        "dialogue": "Request failedProjectX companion\n{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}Request failedProjectX companion\n{\n  \"status\": \"invalid_request\",\n  \"success\": false,\n  \"response\": \"Request did not satisfy the bounded brain contract\"\n}Local statusProjectX companion\n{\n  \"answer_parts\": [\n    {\n      \"act\": \"teaching\",\n      \"commitment_ids\": [],\n      \"epistemic_status\": \"unverified\",\n      \"evidence_ids\": [\n        \"MEANING|01cf1ee9c7ce5629\"\n      ],\n      \"facts\": [],\n      \"question\": \"teach meaning: sketches => selector: .txt files\",\n      \"source_observations\": [],\n      \"source_paths\": [],\n      \"status\": \"taught\",\n      \"success\": true,\n      \"task_id\": null,\n      \"text\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n      \"tx_id\": null,\n      \"type\": \"TEACHING_CONSTRUCTION\",\n      \"undo_id\": null,\n      \"verified_success\": false\n    }\n  ],\n  \"canonical_template\": \"selector: .txt files\",\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"commitment_ids\": [],\n  \"conversation_id\": \"rev17-browser-owner-session\",\n  \"dialogue\": {\n    \"conversation_id\": \"rev17-browser-owner-session\",\n    \"current_goal\": null,\n    \"identity\": \"ProjectX\",\n    \"motto\": \"Because X means Anything and Everything.\",\n    \"pending_question\": null,\n    \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n    \"style\": {\n      \"warmth\": true,\n      \"wit\": true\n    },\n    \"turn_count\": 1\n  },\n  \"evidence_ids\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"evidence_refs\": [\n    \"MEANING|01cf1ee9c7ce5629\"\n  ],\n  \"example_template\": \"sketches\",\n  \"goal_refs\": [],\n  \"kind\": \"selector\",\n  \"meaning_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"phrase_id\": \"MEANING|01cf1ee9c7ce5629\",\n  \"resources\": {\n    \"companion_decision_seconds\": 0.0006349999966914766,\n    \"companion_excluded_action_checkpoint_seconds\": 0,\n    \"companion_turn_seconds_before_checkpoint\": 0.0006349999966914766\n  },\n  \"response\": \"Got it. I\u2019ll use that meaning and check its transfer during sleep.\",\n  \"selector\": {\n    \"extensions\": [\n      \".txt\"\n    ],\n    \"workspace\": true\n  },\n  \"slots\": [],\n  \"source_paths\": [],\n  \"standing_goals\": {\n    \"cards\": [],\n    \"goals\": [],\n    \"last_receipts\": []\n  },\n  \"state_hash\": \"5c06717b88b6581e908943342d8a527a13fc55cae51446491791488442501a2b\",\n  \"status\": \"taught\",\n  \"stored\": true,\n  \"success\": true,\n  \"turn_classification\": {\n    \"acts\": [\n      {\n        \"act\": \"teaching\",\n        \"interpreted_text\": \"teach meaning: sketches => selector: .txt files\",\n        \"text\": \"teach meaning: sketches => selector: .txt files\",\n        \"type\": \"TEACHING_CONSTRUCTION\"\n      }\n    ],\n    \"is_compound\": false,\n    \"is_question\": false,\n    \"schema\": \"projectx-companion-turn-v1\"\n  },\n  \"validated\": true,\n  \"verified_success\": false\n}Local statusProjectX companion\n{\n  \"capability\": {\n    \"bin\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"count_reliability\": 0,\n    \"evidence\": [],\n    \"key\": \"projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23\",\n    \"n\": 0,\n    \"observations\": 0,\n    \"p\": 0.5,\n    \"posterior_p\": 0.5,\n    \"posterior_uncertainty\": 0.28867513459481287,\n    \"scope\": {\n      \"combination\": \"novel\",\n      \"corrected_failure\": false,\n      \"domain\": \"projectx\",\n      \"source_freshness\": \"fresh\",\n      \"task_family\": \"organize\"\n    },\n    \"scope_status\": \"unseen\",\n    \"shrinkage\": 0,\n    \"succ\": 0,\n    \"supported\": false,\n    \"uncertainty\": 0.28867513459481287\n  },\n  \"classification\": {\n    \"acts\": [\n      {\n        \"act\": \"task_request\",\n        ",
+        "evidence_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+        "health": "\u25cf HMAC verified \u00b7 cycle 0",
+        "last_task": "f8ea392c212f4dc4ba0451342595ab98",
+        "last_undo": null,
+        "mode": "execute",
+        "result_text": "{\n  \"clarification\": \"Select a retained task id before correcting its outcome.\",\n  \"status\": \"clarification_required\",\n  \"success\": false\n}",
+        "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\diag-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals.",
+        "undo_disabled": true
+      },
+      "label": "undo",
+      "results": [],
+      "skipped": "undo_disabled"
+    }
+  ]
+}

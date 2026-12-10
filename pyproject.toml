@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "projectx-release"
+version = "32.1.1"
+description = "ProjectX standalone release packaging of Ring 0 kernel v24.0.1 and Ring 1 bridge v32.1.1"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "testReleaseHygiene.py"]
+addopts = "-q -p no:cacheprovider"

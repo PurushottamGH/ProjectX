@@ -1,0 +1,2210 @@
+{
+  "created_utc": "2026-11-19T17:44:59Z",
+  "passed": false,
+  "schema": "projectx-phase40-rev18-dev-server-trace-v1",
+  "server_errors": [
+    {
+      "body": {
+        "companion": true,
+        "conversation_id": "rev17-browser-owner-session",
+        "mode": "execute",
+        "root_dir": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+        "text": "Copy sketches into \"BrowserCopies\" and keep originals."
+      },
+      "message": "whole physical ProjectX file or byte ceiling exceeded before write",
+      "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\chrome_trace_rev18.py\", line 62, in captured_projectx\n    return original_projectx(self, body, route)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\brain_server.py\", line 599, in projectx\n    result = self.agent.projectx(_text(body.get('text')), root_dir=body.get('root_dir'), mode=mode,\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\agent.py\", line 89, in projectx\n    return self._brain_turn(operation, preview=mode == 'plan')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\agent.py\", line 98, in _brain_turn\n    return operation()\n           ^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\agent.py\", line 85, in operation\n    return companion_turn(self, text, root_dir=root_dir, mode=mode,\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\companion.py\", line 3065, in companion_turn\n    task_result = _task_turn(agent, meaning['canonical'], root_dir, mode, cid, task_options)\n                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\companion.py\", line 2747, in _task_turn\n    return _task_turn_native(agent, text, root_dir, mode, conversation_id, task_options)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\companion.py\", line 2787, in _task_turn_native\n    result = _plain(projectx(agent, text, root_dir=root_dir, mode=mode, conversation_id=conversation_id, **task_options))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\projectx_runtime.py\", line 1574, in projectx\n    response = _projectx_once(\n               ^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\cognition\\projectx_runtime.py\", line 2182, in _projectx_once\n    receipt = COMPUTER.execute_plan(file_plan, journal_root=context['journal_root'], auth_key=context['_auth_key'], limits=limits, protected_roots=protected, progress_callback=file_progress if callback else None, recovery_limits=context.get('recovery_limits'), recovery_root=context.get('recovery_root'))\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\computer_tools.py\", line 24, in execute_plan\n    def execute_plan(plan, **kwargs): return _engine().execute_plan(plan, **kwargs)\n                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\environment\\computer_control.py\", line 2333, in execute_plan\n    _brain_effect_preflight(root, plan['actions'], audit_files=2,\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\environment\\computer_control.py\", line 452, in _brain_effect_preflight\n    check_projectx_capacity(target,\n  File \"C:\\Users\\Example\\Documents\\ProjectX\\XAIP_CORE\\src\\xaip\\environment\\computer_control.py\", line 427, in check_projectx_capacity\n    raise ValueError('whole physical ProjectX file or byte ceiling exceeded before write')\nValueError: whole physical ProjectX file or byte ceiling exceeded before write\n",
+      "type": "ValueError"
+    }
+  ],
+  "steps": [
+    {
+      "label": "preview-plan",
+      "last_results": [
+        {
+          "body": {
+            "capability": {
+              "bin": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "count_reliability": 0.0,
+              "evidence": [],
+              "key": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "n": 0,
+              "observations": 0,
+              "p": 0.5,
+              "posterior_p": 0.5,
+              "posterior_uncertainty": 0.28867513459481287,
+              "scope": {
+                "combination": "novel",
+                "corrected_failure": false,
+                "domain": "projectx",
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "scope_status": "unseen",
+              "shrinkage": 0.0,
+              "succ": 0,
+              "supported": false,
+              "uncertainty": 0.28867513459481287
+            },
+            "classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "construction_candidates": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "counterfactual": {
+              "broken_imports": [],
+              "created_paths": [
+                "PreviewCopies/sample.txt"
+              ],
+              "estimated_byte_delta": 22,
+              "moved_paths": [],
+              "predicted_state": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "PreviewCopies",
+                  "VoiceCopies"
+                ],
+                "excluded_paths": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "files": {
+                  "PreviewCopies/sample.txt": {
+                    "category": "docs",
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  },
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916587,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916586,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916585,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "project_roots": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+                "root_identity": {
+                  "inode": 3659174697627239,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "table_schemas": {}
+              },
+              "prediction_hash": "9d6d09eb36dcd4c62081d236e89af04e9e301ff1122ec9c520d7736b73af77ac",
+              "preserved_exclusions": [
+                "keep.py",
+                "private.txt"
+              ],
+              "quarantined_paths": [],
+              "risk_score": 0.002,
+              "safe": true,
+              "schema": "projectx-counterfactual-v1",
+              "status": "safe",
+              "valid_imports": [],
+              "violations": []
+            },
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "The plan is ready for review. 1 local actions are proposed.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence": [],
+            "evidence_ids": [],
+            "evidence_refs": [],
+            "goal_refs": [],
+            "identity": "ProjectX",
+            "intent": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "clarification": null,
+              "conditions": [],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "entities": [
+                "sample.txt"
+              ],
+              "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+              "schema": "projectx-intent-v1",
+              "self_model_features": {
+                "action_count": 1,
+                "combination": "novel",
+                "condition_count": 0,
+                "corrected_failure": false,
+                "plan_found": true,
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "source_freshness": "fresh",
+              "unsupported": []
+            },
+            "motto": "Because X means Anything and Everything.",
+            "native_plan": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "intent": {
+                "actions": [
+                  {
+                    "copy_requested": true,
+                    "depends_on": [],
+                    "enabled": true,
+                    "exclusions": [],
+                    "id": "action_1",
+                    "kind": "organize",
+                    "moves": {
+                      "sample.txt": "PreviewCopies/sample.txt"
+                    },
+                    "paths": [
+                      "sample.txt"
+                    ],
+                    "span": [
+                      0,
+                      38
+                    ]
+                  }
+                ],
+                "clarification": null,
+                "conditions": [],
+                "constraints": {
+                  "copy_paths": [
+                    "sample.txt"
+                  ],
+                  "exclude": [],
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "preserve_backups": true,
+                  "preserve_python_names": true,
+                  "rename_allowed": false
+                },
+                "entities": [
+                  "sample.txt"
+                ],
+                "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+                "schema": "projectx-intent-v1",
+                "self_model_features": {
+                  "action_count": 1,
+                  "combination": "novel",
+                  "condition_count": 0,
+                  "corrected_failure": false,
+                  "plan_found": true,
+                  "source_freshness": "fresh",
+                  "task_family": "organize"
+                },
+                "source_freshness": "fresh",
+                "unsupported": []
+              },
+              "preconditions": [],
+              "schema": "projectx-task-plan-v1",
+              "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+              "verification": [
+                "contained paths",
+                "source hashes",
+                "independent effects"
+              ]
+            },
+            "plan": {
+              "actions": [
+                {
+                  "after_sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "after_size": 22,
+                  "destination": "PreviewCopies/sample.txt",
+                  "kind": "copy",
+                  "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "size": 22,
+                  "source": "sample.txt"
+                }
+              ],
+              "before": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "VoiceCopies"
+                ],
+                "duplicates": [],
+                "files": {
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916587,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916586,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916585,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "organization_score": 0.0,
+                "project_roots": [],
+                "reference_scan_complete": true,
+                "referenced_files": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+                "root_identity": {
+                  "inode": 3659174697627239,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "state_hash": "62d1db960367cf8cc298106c7940fb4c1c1ccd66e3dd391e5429d2df288d4dc0"
+              },
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false,
+                "selected_paths": [
+                  "sample.txt"
+                ]
+              },
+              "created_directories": [
+                "PreviewCopies"
+              ],
+              "options": {
+                "deduplicate": false,
+                "remove_junk": false,
+                "repair_python": false
+              },
+              "outputs": {},
+              "patches": {},
+              "plan_hash": "013ddd8d35adb698b790570ee9c8eaddea683c0458477dfbd9206ac89003f707",
+              "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+              "root_identity": {
+                "inode": 3659174697627239,
+                "volume": 251063870
+              },
+              "schema": "projectx-file-plan-v1",
+              "summary": {
+                "action_count": 1,
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "quarantined": 0,
+                "repair_applied": false,
+                "repair_unavailable": false
+              }
+            },
+            "remembered_rules": [],
+            "request_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+            "resources": {
+              "analysis_seconds": 0.0,
+              "candidates": 0,
+              "companion_decision_seconds": 0.007160399996791966,
+              "companion_excluded_action_checkpoint_seconds": 0.12476869999954943,
+              "companion_turn_seconds_before_checkpoint": 0.1319290999963414,
+              "cost_accounting_complete": true,
+              "elapsed_seconds": 0.06818300000304589,
+              "guest_steps": 0,
+              "observed_bytes": 57,
+              "observed_files": 3,
+              "planning_seconds": 0.06554119999782415,
+              "relational_vm_steps": 0,
+              "search_applicable": false,
+              "search_seconds": 0.0,
+              "table_processing_steps": 0
+            },
+            "response": "The plan is ready for review. 1 local actions are proposed.",
+            "result": [],
+            "schema": "projectx-task-result-v1",
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "status": "planned",
+            "success": true,
+            "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "tx_id": null,
+            "unsupported_preferences": [],
+            "verified_success": false
+          },
+          "descriptor": {
+            "mode": "plan",
+            "text": "Copy \"sample.txt\" into \"PreviewCopies\"."
+          },
+          "path": "/api/projectx",
+          "sequence": 8
+        }
+      ],
+      "reply": {
+        "capability": {
+          "bin": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+          "count_reliability": 0.0,
+          "evidence": [],
+          "key": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+          "n": 0,
+          "observations": 0,
+          "p": 0.5,
+          "posterior_p": 0.5,
+          "posterior_uncertainty": 0.28867513459481287,
+          "scope": {
+            "combination": "novel",
+            "corrected_failure": false,
+            "domain": "projectx",
+            "source_freshness": "fresh",
+            "task_family": "organize"
+          },
+          "scope_status": "unseen",
+          "shrinkage": 0.0,
+          "succ": 0,
+          "supported": false,
+          "uncertainty": 0.28867513459481287
+        },
+        "classification": {
+          "acts": [
+            {
+              "act": "task_request",
+              "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+              "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+              "type": "ACTION_OR_LIFECYCLE_COMMAND"
+            }
+          ],
+          "is_compound": false,
+          "is_question": false,
+          "schema": "projectx-companion-turn-v1"
+        },
+        "commitment_ids": [],
+        "construction_candidates": [],
+        "conversation_id": "rev17-browser-owner-session",
+        "counterfactual": {
+          "broken_imports": [],
+          "created_paths": [
+            "PreviewCopies/sample.txt"
+          ],
+          "estimated_byte_delta": 22,
+          "moved_paths": [],
+          "predicted_state": {
+            "audit_files": [],
+            "code_dependencies": {
+              "keep.py": {
+                "independent": true,
+                "local": []
+              }
+            },
+            "directories": [
+              "PreviewCopies",
+              "VoiceCopies"
+            ],
+            "excluded_paths": [
+              "keep.py",
+              "private.txt"
+            ],
+            "files": {
+              "PreviewCopies/sample.txt": {
+                "category": "docs",
+                "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                "size": 22
+              },
+              "keep.py": {
+                "category": "code",
+                "identity": {
+                  "ctime_ns": 1795110299922915900,
+                  "inode": 3377699720916587,
+                  "mtime_ns": 1795110299922915900,
+                  "volume": 251063870
+                },
+                "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                "size": 10
+              },
+              "private.txt": {
+                "category": "docs",
+                "identity": {
+                  "ctime_ns": 1795110299922915900,
+                  "inode": 3377699720916586,
+                  "mtime_ns": 1795110299922915900,
+                  "volume": 251063870
+                },
+                "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                "size": 25
+              },
+              "sample.txt": {
+                "category": "docs",
+                "identity": {
+                  "ctime_ns": 1795110299922915900,
+                  "inode": 3377699720916585,
+                  "mtime_ns": 1795110299922915900,
+                  "volume": 251063870
+                },
+                "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                "size": 22
+              }
+            },
+            "project_roots": [],
+            "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+            "root_identity": {
+              "inode": 3659174697627239,
+              "volume": 251063870
+            },
+            "schema": "projectx-workspace-v1",
+            "table_schemas": {}
+          },
+          "prediction_hash": "9d6d09eb36dcd4c62081d236e89af04e9e301ff1122ec9c520d7736b73af77ac",
+          "preserved_exclusions": [
+            "keep.py",
+            "private.txt"
+          ],
+          "quarantined_paths": [],
+          "risk_score": 0.002,
+          "safe": true,
+          "schema": "projectx-counterfactual-v1",
+          "status": "safe",
+          "valid_imports": [],
+          "violations": []
+        },
+        "dialogue": {
+          "conversation_id": "rev17-browser-owner-session",
+          "current_goal": null,
+          "identity": "ProjectX",
+          "motto": "Because X means Anything and Everything.",
+          "pending_question": null,
+          "response": "The plan is ready for review. 1 local actions are proposed.",
+          "style": {
+            "warmth": true,
+            "wit": true
+          },
+          "turn_count": 1
+        },
+        "evidence": [],
+        "evidence_ids": [],
+        "evidence_refs": [],
+        "goal_refs": [],
+        "identity": "ProjectX",
+        "intent": {
+          "actions": [
+            {
+              "copy_requested": true,
+              "depends_on": [],
+              "enabled": true,
+              "exclusions": [],
+              "id": "action_1",
+              "kind": "organize",
+              "moves": {
+                "sample.txt": "PreviewCopies/sample.txt"
+              },
+              "paths": [
+                "sample.txt"
+              ],
+              "span": [
+                0,
+                38
+              ]
+            }
+          ],
+          "clarification": null,
+          "conditions": [],
+          "constraints": {
+            "copy_paths": [
+              "sample.txt"
+            ],
+            "exclude": [],
+            "moves": {
+              "sample.txt": "PreviewCopies/sample.txt"
+            },
+            "preserve_backups": true,
+            "preserve_python_names": true,
+            "rename_allowed": false
+          },
+          "entities": [
+            "sample.txt"
+          ],
+          "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+          "schema": "projectx-intent-v1",
+          "self_model_features": {
+            "action_count": 1,
+            "combination": "novel",
+            "condition_count": 0,
+            "corrected_failure": false,
+            "plan_found": true,
+            "source_freshness": "fresh",
+            "task_family": "organize"
+          },
+          "source_freshness": "fresh",
+          "unsupported": []
+        },
+        "motto": "Because X means Anything and Everything.",
+        "native_plan": {
+          "actions": [
+            {
+              "copy_requested": true,
+              "depends_on": [],
+              "enabled": true,
+              "exclusions": [],
+              "id": "action_1",
+              "kind": "organize",
+              "moves": {
+                "sample.txt": "PreviewCopies/sample.txt"
+              },
+              "paths": [
+                "sample.txt"
+              ],
+              "span": [
+                0,
+                38
+              ]
+            }
+          ],
+          "constraints": {
+            "copy_paths": [
+              "sample.txt"
+            ],
+            "exclude": [],
+            "moves": {
+              "sample.txt": "PreviewCopies/sample.txt"
+            },
+            "preserve_backups": true,
+            "preserve_python_names": true,
+            "rename_allowed": false
+          },
+          "intent": {
+            "actions": [
+              {
+                "copy_requested": true,
+                "depends_on": [],
+                "enabled": true,
+                "exclusions": [],
+                "id": "action_1",
+                "kind": "organize",
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "paths": [
+                  "sample.txt"
+                ],
+                "span": [
+                  0,
+                  38
+                ]
+              }
+            ],
+            "clarification": null,
+            "conditions": [],
+            "constraints": {
+              "copy_paths": [
+                "sample.txt"
+              ],
+              "exclude": [],
+              "moves": {
+                "sample.txt": "PreviewCopies/sample.txt"
+              },
+              "preserve_backups": true,
+              "preserve_python_names": true,
+              "rename_allowed": false
+            },
+            "entities": [
+              "sample.txt"
+            ],
+            "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+            "schema": "projectx-intent-v1",
+            "self_model_features": {
+              "action_count": 1,
+              "combination": "novel",
+              "condition_count": 0,
+              "corrected_failure": false,
+              "plan_found": true,
+              "source_freshness": "fresh",
+              "task_family": "organize"
+            },
+            "source_freshness": "fresh",
+            "unsupported": []
+          },
+          "preconditions": [],
+          "schema": "projectx-task-plan-v1",
+          "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+          "verification": [
+            "contained paths",
+            "source hashes",
+            "independent effects"
+          ]
+        },
+        "plan": {
+          "actions": [
+            {
+              "after_sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+              "after_size": 22,
+              "destination": "PreviewCopies/sample.txt",
+              "kind": "copy",
+              "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+              "size": 22,
+              "source": "sample.txt"
+            }
+          ],
+          "before": {
+            "audit_files": [],
+            "code_dependencies": {
+              "keep.py": {
+                "independent": true,
+                "local": []
+              }
+            },
+            "directories": [
+              "VoiceCopies"
+            ],
+            "duplicates": [],
+            "files": {
+              "keep.py": {
+                "category": "code",
+                "identity": {
+                  "ctime_ns": 1795110299922915900,
+                  "inode": 3377699720916587,
+                  "mtime_ns": 1795110299922915900,
+                  "volume": 251063870
+                },
+                "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                "size": 10
+              },
+              "private.txt": {
+                "category": "docs",
+                "identity": {
+                  "ctime_ns": 1795110299922915900,
+                  "inode": 3377699720916586,
+                  "mtime_ns": 1795110299922915900,
+                  "volume": 251063870
+                },
+                "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                "size": 25
+              },
+              "sample.txt": {
+                "category": "docs",
+                "identity": {
+                  "ctime_ns": 1795110299922915900,
+                  "inode": 3377699720916585,
+                  "mtime_ns": 1795110299922915900,
+                  "volume": 251063870
+                },
+                "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                "size": 22
+              }
+            },
+            "organization_score": 0.0,
+            "project_roots": [],
+            "reference_scan_complete": true,
+            "referenced_files": [],
+            "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+            "root_identity": {
+              "inode": 3659174697627239,
+              "volume": 251063870
+            },
+            "schema": "projectx-workspace-v1",
+            "state_hash": "62d1db960367cf8cc298106c7940fb4c1c1ccd66e3dd391e5429d2df288d4dc0"
+          },
+          "constraints": {
+            "copy_paths": [
+              "sample.txt"
+            ],
+            "exclude": [
+              "keep.py",
+              "private.txt"
+            ],
+            "moves": {
+              "sample.txt": "PreviewCopies/sample.txt"
+            },
+            "preserve_backups": true,
+            "preserve_python_names": true,
+            "rename_allowed": false,
+            "selected_paths": [
+              "sample.txt"
+            ]
+          },
+          "created_directories": [
+            "PreviewCopies"
+          ],
+          "options": {
+            "deduplicate": false,
+            "remove_junk": false,
+            "repair_python": false
+          },
+          "outputs": {},
+          "patches": {},
+          "plan_hash": "013ddd8d35adb698b790570ee9c8eaddea683c0458477dfbd9206ac89003f707",
+          "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+          "root_identity": {
+            "inode": 3659174697627239,
+            "volume": 251063870
+          },
+          "schema": "projectx-file-plan-v1",
+          "summary": {
+            "action_count": 1,
+            "preserve_backups": true,
+            "preserve_python_names": true,
+            "quarantined": 0,
+            "repair_applied": false,
+            "repair_unavailable": false
+          }
+        },
+        "remembered_rules": [],
+        "request_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+        "resources": {
+          "analysis_seconds": 0.0,
+          "candidates": 0,
+          "companion_decision_seconds": 0.007160399996791966,
+          "companion_excluded_action_checkpoint_seconds": 0.12476869999954943,
+          "companion_turn_seconds_before_checkpoint": 0.1319290999963414,
+          "cost_accounting_complete": true,
+          "elapsed_seconds": 0.06818300000304589,
+          "guest_steps": 0,
+          "observed_bytes": 57,
+          "observed_files": 3,
+          "planning_seconds": 0.06554119999782415,
+          "relational_vm_steps": 0,
+          "search_applicable": false,
+          "search_seconds": 0.0,
+          "table_processing_steps": 0
+        },
+        "response": "The plan is ready for review. 1 local actions are proposed.",
+        "result": [],
+        "schema": "projectx-task-result-v1",
+        "source_paths": [],
+        "standing_goals": {
+          "cards": [],
+          "goals": [],
+          "last_receipts": []
+        },
+        "status": "planned",
+        "success": true,
+        "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+        "turn_classification": {
+          "acts": [
+            {
+              "act": "task_request",
+              "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+              "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+              "type": "ACTION_OR_LIFECYCLE_COMMAND"
+            }
+          ],
+          "is_compound": false,
+          "is_question": false,
+          "schema": "projectx-companion-turn-v1"
+        },
+        "tx_id": null,
+        "unsupported_preferences": [],
+        "verified_success": false
+      }
+    },
+    {
+      "label": "teaching-execute",
+      "last_results": [
+        {
+          "body": {
+            "capability": {
+              "bin": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "count_reliability": 0.0,
+              "evidence": [],
+              "key": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "n": 0,
+              "observations": 0,
+              "p": 0.5,
+              "posterior_p": 0.5,
+              "posterior_uncertainty": 0.28867513459481287,
+              "scope": {
+                "combination": "novel",
+                "corrected_failure": false,
+                "domain": "projectx",
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "scope_status": "unseen",
+              "shrinkage": 0.0,
+              "succ": 0,
+              "supported": false,
+              "uncertainty": 0.28867513459481287
+            },
+            "classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "construction_candidates": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "counterfactual": {
+              "broken_imports": [],
+              "created_paths": [
+                "PreviewCopies/sample.txt"
+              ],
+              "estimated_byte_delta": 22,
+              "moved_paths": [],
+              "predicted_state": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "PreviewCopies",
+                  "VoiceCopies"
+                ],
+                "excluded_paths": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "files": {
+                  "PreviewCopies/sample.txt": {
+                    "category": "docs",
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  },
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916587,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916586,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916585,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "project_roots": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+                "root_identity": {
+                  "inode": 3659174697627239,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "table_schemas": {}
+              },
+              "prediction_hash": "9d6d09eb36dcd4c62081d236e89af04e9e301ff1122ec9c520d7736b73af77ac",
+              "preserved_exclusions": [
+                "keep.py",
+                "private.txt"
+              ],
+              "quarantined_paths": [],
+              "risk_score": 0.002,
+              "safe": true,
+              "schema": "projectx-counterfactual-v1",
+              "status": "safe",
+              "valid_imports": [],
+              "violations": []
+            },
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "The plan is ready for review. 1 local actions are proposed.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence": [],
+            "evidence_ids": [],
+            "evidence_refs": [],
+            "goal_refs": [],
+            "identity": "ProjectX",
+            "intent": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "clarification": null,
+              "conditions": [],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "entities": [
+                "sample.txt"
+              ],
+              "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+              "schema": "projectx-intent-v1",
+              "self_model_features": {
+                "action_count": 1,
+                "combination": "novel",
+                "condition_count": 0,
+                "corrected_failure": false,
+                "plan_found": true,
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "source_freshness": "fresh",
+              "unsupported": []
+            },
+            "motto": "Because X means Anything and Everything.",
+            "native_plan": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "intent": {
+                "actions": [
+                  {
+                    "copy_requested": true,
+                    "depends_on": [],
+                    "enabled": true,
+                    "exclusions": [],
+                    "id": "action_1",
+                    "kind": "organize",
+                    "moves": {
+                      "sample.txt": "PreviewCopies/sample.txt"
+                    },
+                    "paths": [
+                      "sample.txt"
+                    ],
+                    "span": [
+                      0,
+                      38
+                    ]
+                  }
+                ],
+                "clarification": null,
+                "conditions": [],
+                "constraints": {
+                  "copy_paths": [
+                    "sample.txt"
+                  ],
+                  "exclude": [],
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "preserve_backups": true,
+                  "preserve_python_names": true,
+                  "rename_allowed": false
+                },
+                "entities": [
+                  "sample.txt"
+                ],
+                "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+                "schema": "projectx-intent-v1",
+                "self_model_features": {
+                  "action_count": 1,
+                  "combination": "novel",
+                  "condition_count": 0,
+                  "corrected_failure": false,
+                  "plan_found": true,
+                  "source_freshness": "fresh",
+                  "task_family": "organize"
+                },
+                "source_freshness": "fresh",
+                "unsupported": []
+              },
+              "preconditions": [],
+              "schema": "projectx-task-plan-v1",
+              "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+              "verification": [
+                "contained paths",
+                "source hashes",
+                "independent effects"
+              ]
+            },
+            "plan": {
+              "actions": [
+                {
+                  "after_sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "after_size": 22,
+                  "destination": "PreviewCopies/sample.txt",
+                  "kind": "copy",
+                  "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "size": 22,
+                  "source": "sample.txt"
+                }
+              ],
+              "before": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "VoiceCopies"
+                ],
+                "duplicates": [],
+                "files": {
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916587,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916586,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916585,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "organization_score": 0.0,
+                "project_roots": [],
+                "reference_scan_complete": true,
+                "referenced_files": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+                "root_identity": {
+                  "inode": 3659174697627239,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "state_hash": "62d1db960367cf8cc298106c7940fb4c1c1ccd66e3dd391e5429d2df288d4dc0"
+              },
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false,
+                "selected_paths": [
+                  "sample.txt"
+                ]
+              },
+              "created_directories": [
+                "PreviewCopies"
+              ],
+              "options": {
+                "deduplicate": false,
+                "remove_junk": false,
+                "repair_python": false
+              },
+              "outputs": {},
+              "patches": {},
+              "plan_hash": "013ddd8d35adb698b790570ee9c8eaddea683c0458477dfbd9206ac89003f707",
+              "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+              "root_identity": {
+                "inode": 3659174697627239,
+                "volume": 251063870
+              },
+              "schema": "projectx-file-plan-v1",
+              "summary": {
+                "action_count": 1,
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "quarantined": 0,
+                "repair_applied": false,
+                "repair_unavailable": false
+              }
+            },
+            "remembered_rules": [],
+            "request_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+            "resources": {
+              "analysis_seconds": 0.0,
+              "candidates": 0,
+              "companion_decision_seconds": 0.007160399996791966,
+              "companion_excluded_action_checkpoint_seconds": 0.12476869999954943,
+              "companion_turn_seconds_before_checkpoint": 0.1319290999963414,
+              "cost_accounting_complete": true,
+              "elapsed_seconds": 0.06818300000304589,
+              "guest_steps": 0,
+              "observed_bytes": 57,
+              "observed_files": 3,
+              "planning_seconds": 0.06554119999782415,
+              "relational_vm_steps": 0,
+              "search_applicable": false,
+              "search_seconds": 0.0,
+              "table_processing_steps": 0
+            },
+            "response": "The plan is ready for review. 1 local actions are proposed.",
+            "result": [],
+            "schema": "projectx-task-result-v1",
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "status": "planned",
+            "success": true,
+            "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "tx_id": null,
+            "unsupported_preferences": [],
+            "verified_success": false
+          },
+          "descriptor": {
+            "mode": "plan",
+            "text": "Copy \"sample.txt\" into \"PreviewCopies\"."
+          },
+          "path": "/api/projectx",
+          "sequence": 8
+        },
+        {
+          "body": {
+            "answer_parts": [
+              {
+                "act": "teaching",
+                "commitment_ids": [],
+                "epistemic_status": "unverified",
+                "evidence_ids": [
+                  "MEANING|01cf1ee9c7ce5629"
+                ],
+                "facts": [],
+                "question": "teach meaning: sketches => selector: .txt files",
+                "source_observations": [],
+                "source_paths": [],
+                "status": "taught",
+                "success": true,
+                "task_id": null,
+                "text": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+                "tx_id": null,
+                "type": "TEACHING_CONSTRUCTION",
+                "undo_id": null,
+                "verified_success": false
+              }
+            ],
+            "canonical_template": "selector: .txt files",
+            "classification": {
+              "acts": [
+                {
+                  "act": "teaching",
+                  "interpreted_text": "teach meaning: sketches => selector: .txt files",
+                  "text": "teach meaning: sketches => selector: .txt files",
+                  "type": "TEACHING_CONSTRUCTION"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence_ids": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "evidence_refs": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "example_template": "sketches",
+            "goal_refs": [],
+            "kind": "selector",
+            "meaning_id": "MEANING|01cf1ee9c7ce5629",
+            "phrase_id": "MEANING|01cf1ee9c7ce5629",
+            "resources": {
+              "companion_decision_seconds": 0.0015606000015395693,
+              "companion_excluded_action_checkpoint_seconds": 0.0,
+              "companion_turn_seconds_before_checkpoint": 0.0015606000015395693
+            },
+            "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+            "selector": {
+              "extensions": [
+                ".txt"
+              ],
+              "workspace": true
+            },
+            "slots": [],
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "state_hash": "2e2f46fd7e78862ef7eb088f7c2be65a90a0de66db0d8fd07360145a2cc5eb53",
+            "status": "taught",
+            "stored": true,
+            "success": true,
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "teaching",
+                  "interpreted_text": "teach meaning: sketches => selector: .txt files",
+                  "text": "teach meaning: sketches => selector: .txt files",
+                  "type": "TEACHING_CONSTRUCTION"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "validated": true,
+            "verified_success": false
+          },
+          "descriptor": {
+            "mode": "execute",
+            "text": "teach meaning: sketches => selector: .txt files"
+          },
+          "path": "/api/projectx",
+          "sequence": 10
+        }
+      ],
+      "reply": {
+        "answer_parts": [
+          {
+            "act": "teaching",
+            "commitment_ids": [],
+            "epistemic_status": "unverified",
+            "evidence_ids": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "facts": [],
+            "question": "teach meaning: sketches => selector: .txt files",
+            "source_observations": [],
+            "source_paths": [],
+            "status": "taught",
+            "success": true,
+            "task_id": null,
+            "text": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+            "tx_id": null,
+            "type": "TEACHING_CONSTRUCTION",
+            "undo_id": null,
+            "verified_success": false
+          }
+        ],
+        "canonical_template": "selector: .txt files",
+        "classification": {
+          "acts": [
+            {
+              "act": "teaching",
+              "interpreted_text": "teach meaning: sketches => selector: .txt files",
+              "text": "teach meaning: sketches => selector: .txt files",
+              "type": "TEACHING_CONSTRUCTION"
+            }
+          ],
+          "is_compound": false,
+          "is_question": false,
+          "schema": "projectx-companion-turn-v1"
+        },
+        "commitment_ids": [],
+        "conversation_id": "rev17-browser-owner-session",
+        "dialogue": {
+          "conversation_id": "rev17-browser-owner-session",
+          "current_goal": null,
+          "identity": "ProjectX",
+          "motto": "Because X means Anything and Everything.",
+          "pending_question": null,
+          "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+          "style": {
+            "warmth": true,
+            "wit": true
+          },
+          "turn_count": 1
+        },
+        "evidence_ids": [
+          "MEANING|01cf1ee9c7ce5629"
+        ],
+        "evidence_refs": [
+          "MEANING|01cf1ee9c7ce5629"
+        ],
+        "example_template": "sketches",
+        "goal_refs": [],
+        "kind": "selector",
+        "meaning_id": "MEANING|01cf1ee9c7ce5629",
+        "phrase_id": "MEANING|01cf1ee9c7ce5629",
+        "resources": {
+          "companion_decision_seconds": 0.0015606000015395693,
+          "companion_excluded_action_checkpoint_seconds": 0.0,
+          "companion_turn_seconds_before_checkpoint": 0.0015606000015395693
+        },
+        "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+        "selector": {
+          "extensions": [
+            ".txt"
+          ],
+          "workspace": true
+        },
+        "slots": [],
+        "source_paths": [],
+        "standing_goals": {
+          "cards": [],
+          "goals": [],
+          "last_receipts": []
+        },
+        "state_hash": "2e2f46fd7e78862ef7eb088f7c2be65a90a0de66db0d8fd07360145a2cc5eb53",
+        "status": "taught",
+        "stored": true,
+        "success": true,
+        "turn_classification": {
+          "acts": [
+            {
+              "act": "teaching",
+              "interpreted_text": "teach meaning: sketches => selector: .txt files",
+              "text": "teach meaning: sketches => selector: .txt files",
+              "type": "TEACHING_CONSTRUCTION"
+            }
+          ],
+          "is_compound": false,
+          "is_question": false,
+          "schema": "projectx-companion-turn-v1"
+        },
+        "validated": true,
+        "verified_success": false
+      }
+    },
+    {
+      "label": "copy-execute",
+      "last_results": [
+        {
+          "body": {
+            "capability": {
+              "bin": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "count_reliability": 0.0,
+              "evidence": [],
+              "key": "projectx|scope|ac6bfac47dddcdf550c22f5a722700a890b81dc4dca96998a6b68003b1731b23",
+              "n": 0,
+              "observations": 0,
+              "p": 0.5,
+              "posterior_p": 0.5,
+              "posterior_uncertainty": 0.28867513459481287,
+              "scope": {
+                "combination": "novel",
+                "corrected_failure": false,
+                "domain": "projectx",
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "scope_status": "unseen",
+              "shrinkage": 0.0,
+              "succ": 0,
+              "supported": false,
+              "uncertainty": 0.28867513459481287
+            },
+            "classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "construction_candidates": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "counterfactual": {
+              "broken_imports": [],
+              "created_paths": [
+                "PreviewCopies/sample.txt"
+              ],
+              "estimated_byte_delta": 22,
+              "moved_paths": [],
+              "predicted_state": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "PreviewCopies",
+                  "VoiceCopies"
+                ],
+                "excluded_paths": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "files": {
+                  "PreviewCopies/sample.txt": {
+                    "category": "docs",
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  },
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916587,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916586,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916585,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "project_roots": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+                "root_identity": {
+                  "inode": 3659174697627239,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "table_schemas": {}
+              },
+              "prediction_hash": "9d6d09eb36dcd4c62081d236e89af04e9e301ff1122ec9c520d7736b73af77ac",
+              "preserved_exclusions": [
+                "keep.py",
+                "private.txt"
+              ],
+              "quarantined_paths": [],
+              "risk_score": 0.002,
+              "safe": true,
+              "schema": "projectx-counterfactual-v1",
+              "status": "safe",
+              "valid_imports": [],
+              "violations": []
+            },
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "The plan is ready for review. 1 local actions are proposed.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence": [],
+            "evidence_ids": [],
+            "evidence_refs": [],
+            "goal_refs": [],
+            "identity": "ProjectX",
+            "intent": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "clarification": null,
+              "conditions": [],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "entities": [
+                "sample.txt"
+              ],
+              "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+              "schema": "projectx-intent-v1",
+              "self_model_features": {
+                "action_count": 1,
+                "combination": "novel",
+                "condition_count": 0,
+                "corrected_failure": false,
+                "plan_found": true,
+                "source_freshness": "fresh",
+                "task_family": "organize"
+              },
+              "source_freshness": "fresh",
+              "unsupported": []
+            },
+            "motto": "Because X means Anything and Everything.",
+            "native_plan": {
+              "actions": [
+                {
+                  "copy_requested": true,
+                  "depends_on": [],
+                  "enabled": true,
+                  "exclusions": [],
+                  "id": "action_1",
+                  "kind": "organize",
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "paths": [
+                    "sample.txt"
+                  ],
+                  "span": [
+                    0,
+                    38
+                  ]
+                }
+              ],
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false
+              },
+              "intent": {
+                "actions": [
+                  {
+                    "copy_requested": true,
+                    "depends_on": [],
+                    "enabled": true,
+                    "exclusions": [],
+                    "id": "action_1",
+                    "kind": "organize",
+                    "moves": {
+                      "sample.txt": "PreviewCopies/sample.txt"
+                    },
+                    "paths": [
+                      "sample.txt"
+                    ],
+                    "span": [
+                      0,
+                      38
+                    ]
+                  }
+                ],
+                "clarification": null,
+                "conditions": [],
+                "constraints": {
+                  "copy_paths": [
+                    "sample.txt"
+                  ],
+                  "exclude": [],
+                  "moves": {
+                    "sample.txt": "PreviewCopies/sample.txt"
+                  },
+                  "preserve_backups": true,
+                  "preserve_python_names": true,
+                  "rename_allowed": false
+                },
+                "entities": [
+                  "sample.txt"
+                ],
+                "request": "copy \"sample.txt\" into \"PreviewCopies\"",
+                "schema": "projectx-intent-v1",
+                "self_model_features": {
+                  "action_count": 1,
+                  "combination": "novel",
+                  "condition_count": 0,
+                  "corrected_failure": false,
+                  "plan_found": true,
+                  "source_freshness": "fresh",
+                  "task_family": "organize"
+                },
+                "source_freshness": "fresh",
+                "unsupported": []
+              },
+              "preconditions": [],
+              "schema": "projectx-task-plan-v1",
+              "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+              "verification": [
+                "contained paths",
+                "source hashes",
+                "independent effects"
+              ]
+            },
+            "plan": {
+              "actions": [
+                {
+                  "after_sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "after_size": 22,
+                  "destination": "PreviewCopies/sample.txt",
+                  "kind": "copy",
+                  "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                  "size": 22,
+                  "source": "sample.txt"
+                }
+              ],
+              "before": {
+                "audit_files": [],
+                "code_dependencies": {
+                  "keep.py": {
+                    "independent": true,
+                    "local": []
+                  }
+                },
+                "directories": [
+                  "VoiceCopies"
+                ],
+                "duplicates": [],
+                "files": {
+                  "keep.py": {
+                    "category": "code",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916587,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "4c5bd8418cdf2e378d9ae8dd9b8d53eae0d757216a720c0f5fccff79d24e4a82",
+                    "size": 10
+                  },
+                  "private.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916586,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "b818e98ee3bb3415e74b87cc12440fb122da701e4b29efcfa5134d5a99c6fc44",
+                    "size": 25
+                  },
+                  "sample.txt": {
+                    "category": "docs",
+                    "identity": {
+                      "ctime_ns": 1795110299922915900,
+                      "inode": 3377699720916585,
+                      "mtime_ns": 1795110299922915900,
+                      "volume": 251063870
+                    },
+                    "sha256": "14cea78f0a279d3ebc72531d75aea9918e29ccafac1e3b8213633a0570c26c73",
+                    "size": 22
+                  }
+                },
+                "organization_score": 0.0,
+                "project_roots": [],
+                "reference_scan_complete": true,
+                "referenced_files": [],
+                "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+                "root_identity": {
+                  "inode": 3659174697627239,
+                  "volume": 251063870
+                },
+                "schema": "projectx-workspace-v1",
+                "state_hash": "62d1db960367cf8cc298106c7940fb4c1c1ccd66e3dd391e5429d2df288d4dc0"
+              },
+              "constraints": {
+                "copy_paths": [
+                  "sample.txt"
+                ],
+                "exclude": [
+                  "keep.py",
+                  "private.txt"
+                ],
+                "moves": {
+                  "sample.txt": "PreviewCopies/sample.txt"
+                },
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "rename_allowed": false,
+                "selected_paths": [
+                  "sample.txt"
+                ]
+              },
+              "created_directories": [
+                "PreviewCopies"
+              ],
+              "options": {
+                "deduplicate": false,
+                "remove_junk": false,
+                "repair_python": false
+              },
+              "outputs": {},
+              "patches": {},
+              "plan_hash": "013ddd8d35adb698b790570ee9c8eaddea683c0458477dfbd9206ac89003f707",
+              "root": "C:\\Users\\Example\\Documents\\ProjectX\\.phase34-tmp\\phase40-rev18-dev\\trace-selected",
+              "root_identity": {
+                "inode": 3659174697627239,
+                "volume": 251063870
+              },
+              "schema": "projectx-file-plan-v1",
+              "summary": {
+                "action_count": 1,
+                "preserve_backups": true,
+                "preserve_python_names": true,
+                "quarantined": 0,
+                "repair_applied": false,
+                "repair_unavailable": false
+              }
+            },
+            "remembered_rules": [],
+            "request_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+            "resources": {
+              "analysis_seconds": 0.0,
+              "candidates": 0,
+              "companion_decision_seconds": 0.007160399996791966,
+              "companion_excluded_action_checkpoint_seconds": 0.12476869999954943,
+              "companion_turn_seconds_before_checkpoint": 0.1319290999963414,
+              "cost_accounting_complete": true,
+              "elapsed_seconds": 0.06818300000304589,
+              "guest_steps": 0,
+              "observed_bytes": 57,
+              "observed_files": 3,
+              "planning_seconds": 0.06554119999782415,
+              "relational_vm_steps": 0,
+              "search_applicable": false,
+              "search_seconds": 0.0,
+              "table_processing_steps": 0
+            },
+            "response": "The plan is ready for review. 1 local actions are proposed.",
+            "result": [],
+            "schema": "projectx-task-result-v1",
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "status": "planned",
+            "success": true,
+            "task_id": "631ddcc2673f48eea479119bc2e8c3fc",
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "task_request",
+                  "interpreted_text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "text": "Copy \"sample.txt\" into \"PreviewCopies\".",
+                  "type": "ACTION_OR_LIFECYCLE_COMMAND"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "tx_id": null,
+            "unsupported_preferences": [],
+            "verified_success": false
+          },
+          "descriptor": {
+            "mode": "plan",
+            "text": "Copy \"sample.txt\" into \"PreviewCopies\"."
+          },
+          "path": "/api/projectx",
+          "sequence": 8
+        },
+        {
+          "body": {
+            "answer_parts": [
+              {
+                "act": "teaching",
+                "commitment_ids": [],
+                "epistemic_status": "unverified",
+                "evidence_ids": [
+                  "MEANING|01cf1ee9c7ce5629"
+                ],
+                "facts": [],
+                "question": "teach meaning: sketches => selector: .txt files",
+                "source_observations": [],
+                "source_paths": [],
+                "status": "taught",
+                "success": true,
+                "task_id": null,
+                "text": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+                "tx_id": null,
+                "type": "TEACHING_CONSTRUCTION",
+                "undo_id": null,
+                "verified_success": false
+              }
+            ],
+            "canonical_template": "selector: .txt files",
+            "classification": {
+              "acts": [
+                {
+                  "act": "teaching",
+                  "interpreted_text": "teach meaning: sketches => selector: .txt files",
+                  "text": "teach meaning: sketches => selector: .txt files",
+                  "type": "TEACHING_CONSTRUCTION"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "commitment_ids": [],
+            "conversation_id": "rev17-browser-owner-session",
+            "dialogue": {
+              "conversation_id": "rev17-browser-owner-session",
+              "current_goal": null,
+              "identity": "ProjectX",
+              "motto": "Because X means Anything and Everything.",
+              "pending_question": null,
+              "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+              "style": {
+                "warmth": true,
+                "wit": true
+              },
+              "turn_count": 1
+            },
+            "evidence_ids": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "evidence_refs": [
+              "MEANING|01cf1ee9c7ce5629"
+            ],
+            "example_template": "sketches",
+            "goal_refs": [],
+            "kind": "selector",
+            "meaning_id": "MEANING|01cf1ee9c7ce5629",
+            "phrase_id": "MEANING|01cf1ee9c7ce5629",
+            "resources": {
+              "companion_decision_seconds": 0.0015606000015395693,
+              "companion_excluded_action_checkpoint_seconds": 0.0,
+              "companion_turn_seconds_before_checkpoint": 0.0015606000015395693
+            },
+            "response": "Got it. I\u2019ll use that meaning and check its transfer during sleep.",
+            "selector": {
+              "extensions": [
+                ".txt"
+              ],
+              "workspace": true
+            },
+            "slots": [],
+            "source_paths": [],
+            "standing_goals": {
+              "cards": [],
+              "goals": [],
+              "last_receipts": []
+            },
+            "state_hash": "2e2f46fd7e78862ef7eb088f7c2be65a90a0de66db0d8fd07360145a2cc5eb53",
+            "status": "taught",
+            "stored": true,
+            "success": true,
+            "turn_classification": {
+              "acts": [
+                {
+                  "act": "teaching",
+                  "interpreted_text": "teach meaning: sketches => selector: .txt files",
+                  "text": "teach meaning: sketches => selector: .txt files",
+                  "type": "TEACHING_CONSTRUCTION"
+                }
+              ],
+              "is_compound": false,
+              "is_question": false,
+              "schema": "projectx-companion-turn-v1"
+            },
+            "validated": true,
+            "verified_success": false
+          },
+          "descriptor": {
+            "mode": "execute",
+            "text": "teach meaning: sketches => selector: .txt files"
+          },
+          "path": "/api/projectx",
+          "sequence": 10
+        },
+        {
+          "body": {
+            "message": "Request did not satisfy the bounded brain contract",
+            "status": "invalid_request"
+          },
+          "descriptor": {
+            "mode": "execute",
+            "text": "Copy sketches into \"BrowserCopies\" and keep originals."
+          },
+          "path": "/api/projectx",
+          "sequence": 12
+        }
+      ],
+      "reply": {
+        "message": "Request did not satisfy the bounded brain contract",
+        "status": "invalid_request"
+      }
+    }
+  ]
+}

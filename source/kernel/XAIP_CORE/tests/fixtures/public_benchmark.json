@@ -1,0 +1,1669 @@
+{
+  "additional_learning": [
+    {
+      "domain": [
+        [
+          "x.y"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " A.b "
+          ],
+          "expected": "a_b"
+        },
+        {
+          "args": [
+            " C.d "
+          ],
+          "expected": "c_d"
+        }
+      ],
+      "family": "extra_normalize",
+      "hidden_tests": [
+        {
+          "args": [
+            " A.b "
+          ],
+          "expected": "a_b"
+        },
+        {
+          "args": [
+            " C.d "
+          ],
+          "expected": "c_d"
+        }
+      ],
+      "intent": "extra text normalize",
+      "name": "extra_alpha",
+      "source": "def extra_alpha(x):\n    return x.strip().lower().replace('.', '_')\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          "x:y"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " a:b "
+          ],
+          "expected": "A+B"
+        },
+        {
+          "args": [
+            " c:d "
+          ],
+          "expected": "C+D"
+        }
+      ],
+      "family": "extra_normalize",
+      "hidden_tests": [
+        {
+          "args": [
+            " a:b "
+          ],
+          "expected": "A+B"
+        },
+        {
+          "args": [
+            " c:d "
+          ],
+          "expected": "C+D"
+        }
+      ],
+      "intent": "extra text normalize",
+      "name": "extra_beta",
+      "source": "def extra_beta(x):\n    return x.strip().upper().replace(':', '+')\n",
+      "transfer": "constant"
+    }
+  ],
+  "development": [
+    {
+      "domain": [
+        [
+          -11
+        ],
+        [
+          -1
+        ],
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          7
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            -3
+          ],
+          "expected": 259
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": 149
+        }
+      ],
+      "family": "polynomial",
+      "hidden_tests": [
+        {
+          "args": [
+            -10
+          ],
+          "expected": 2849
+        },
+        {
+          "args": [
+            -9
+          ],
+          "expected": 2305
+        },
+        {
+          "args": [
+            -8
+          ],
+          "expected": 1819
+        },
+        {
+          "args": [
+            -7
+          ],
+          "expected": 1391
+        },
+        {
+          "args": [
+            -6
+          ],
+          "expected": 1021
+        },
+        {
+          "args": [
+            -5
+          ],
+          "expected": 709
+        },
+        {
+          "args": [
+            -4
+          ],
+          "expected": 455
+        },
+        {
+          "args": [
+            -3
+          ],
+          "expected": 259
+        },
+        {
+          "args": [
+            -2
+          ],
+          "expected": 121
+        },
+        {
+          "args": [
+            -1
+          ],
+          "expected": 41
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": 19
+        },
+        {
+          "args": [
+            1
+          ],
+          "expected": 55
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": 149
+        },
+        {
+          "args": [
+            3
+          ],
+          "expected": 301
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": 511
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": 779
+        },
+        {
+          "args": [
+            6
+          ],
+          "expected": 1105
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": 1489
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": 1931
+        },
+        {
+          "args": [
+            9
+          ],
+          "expected": 2431
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": 2989
+        }
+      ],
+      "intent": "polynomial score coefficient 29",
+      "name": "dev20261031_0_poly",
+      "source": "def dev20261031_0_poly(x):\n    return x*x*29+x*7+19\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " x y-z_"
+        ],
+        [
+          "  Q_r-s "
+        ],
+        [
+          " Aa "
+        ],
+        [
+          "bB  "
+        ],
+        [
+          " z_Z- "
+        ],
+        [
+          "  m n  "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " A-B_ "
+          ],
+          "expected": "a-b| "
+        },
+        {
+          "args": [
+            " c-D_E "
+          ],
+          "expected": "c-d|e "
+        }
+      ],
+      "family": "normalize",
+      "hidden_tests": [
+        {
+          "args": [
+            " A-B_ "
+          ],
+          "expected": "a-b| "
+        },
+        {
+          "args": [
+            " c-D_E "
+          ],
+          "expected": "c-d|e "
+        },
+        {
+          "args": [
+            " x y-z_"
+          ],
+          "expected": "x y-z|"
+        },
+        {
+          "args": [
+            "  Q_r-s "
+          ],
+          "expected": "q|r-s "
+        },
+        {
+          "args": [
+            " Aa "
+          ],
+          "expected": "aa "
+        },
+        {
+          "args": [
+            "bB  "
+          ],
+          "expected": "bb  "
+        },
+        {
+          "args": [
+            " z_Z- "
+          ],
+          "expected": "z|z- "
+        },
+        {
+          "args": [
+            "  m n  "
+          ],
+          "expected": "m n  "
+        }
+      ],
+      "intent": "normalize text lstrip lower replace '_' with '|'",
+      "name": "dev20261031_0_normal",
+      "source": "def dev20261031_0_normal(x):\n    return x.lstrip().lower().replace('_', '|')\n",
+      "transfer": "operation"
+    },
+    {
+      "domain": [
+        [
+          " 9/-5/"
+        ],
+        [
+          "0/ 8 /2"
+        ],
+        [
+          " -7 /4/ 1 "
+        ],
+        [
+          " 13//-2"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " -3 // 11"
+          ],
+          "expected": -3
+        },
+        {
+          "args": [
+            " 4 /7/ 2 "
+          ],
+          "expected": 2
+        }
+      ],
+      "family": "parse_aggregate",
+      "hidden_tests": [
+        {
+          "args": [
+            " -3 // 11"
+          ],
+          "expected": -3
+        },
+        {
+          "args": [
+            " 4 /7/ 2 "
+          ],
+          "expected": 2
+        },
+        {
+          "args": [
+            " 9/-5/"
+          ],
+          "expected": -5
+        },
+        {
+          "args": [
+            "0/ 8 /2"
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            " -7 /4/ 1 "
+          ],
+          "expected": -7
+        },
+        {
+          "args": [
+            " 13//-2"
+          ],
+          "expected": -2
+        }
+      ],
+      "intent": "normalize filter parse int aggregate min separator '/'",
+      "name": "dev20261031_0_parse",
+      "source": "def dev20261031_0_parse(x):\n    return min(int(t.strip()) for t in x.split('/') if t.strip())\n",
+      "transfer": "operation"
+    },
+    {
+      "domain": [
+        [
+          " 9/-5/"
+        ],
+        [
+          "0/ 8 /2"
+        ],
+        [
+          " -7 /4/ 1 "
+        ],
+        [
+          " 13//-2"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " -3 // 11"
+          ],
+          "expected": 3
+        },
+        {
+          "args": [
+            " 4 /7/ 2 "
+          ],
+          "expected": 2
+        }
+      ],
+      "family": "inner_structure",
+      "hidden_tests": [
+        {
+          "args": [
+            " -3 // 11"
+          ],
+          "expected": 3
+        },
+        {
+          "args": [
+            " 4 /7/ 2 "
+          ],
+          "expected": 2
+        },
+        {
+          "args": [
+            " 9/-5/"
+          ],
+          "expected": 5
+        },
+        {
+          "args": [
+            "0/ 8 /2"
+          ],
+          "expected": 0
+        },
+        {
+          "args": [
+            " -7 /4/ 1 "
+          ],
+          "expected": 1
+        },
+        {
+          "args": [
+            " 13//-2"
+          ],
+          "expected": 2
+        }
+      ],
+      "intent": "normalize filter parse numeric aggregate min separator '/'",
+      "name": "dev20261031_0_inner",
+      "source": "def dev20261031_0_inner(x):\n    return min(abs(int(t.strip())) for t in x.split('/') if t.strip())\n",
+      "transfer": "new_inner_AST"
+    },
+    {
+      "domain": [
+        [
+          6
+        ],
+        [
+          7
+        ],
+        [
+          15
+        ],
+        [
+          23
+        ],
+        [
+          -1
+        ],
+        [
+          -3
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            0
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            1
+          ],
+          "expected": "teal"
+        }
+      ],
+      "family": "conditional",
+      "hidden_tests": [
+        {
+          "args": [
+            -9
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -8
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -7
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -6
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -5
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -4
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -3
+          ],
+          "expected": "amber"
+        },
+        {
+          "args": [
+            -2
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            -1
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            1
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            3
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            6
+          ],
+          "expected": "amber"
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            9
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            11
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            12
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            13
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            14
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            15
+          ],
+          "expected": "amber"
+        },
+        {
+          "args": [
+            16
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            17
+          ],
+          "expected": "teal"
+        },
+        {
+          "args": [
+            18
+          ],
+          "expected": "teal"
+        }
+      ],
+      "intent": "conditional bucket modulus 9 residue 6 labels 'amber' 'teal'",
+      "name": "dev20261031_0_bucket",
+      "source": "def dev20261031_0_bucket(x):\n    return 'amber' if x % 9 == 6 else 'teal'\n",
+      "transfer": "constant_and_relation"
+    },
+    {
+      "domain": [
+        [
+          "v 4.9 and 3.3"
+        ],
+        [
+          "v 0.2 and 8.5"
+        ],
+        [
+          "v 9.9 and 7.1"
+        ],
+        [
+          "v 6.0 and 1.8"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            "v 2.8 and 5.2"
+          ],
+          "expected": 2.8
+        },
+        {
+          "args": [
+            "v 8.4 and 1.1"
+          ],
+          "expected": 1.1
+        }
+      ],
+      "family": "regex_math",
+      "hidden_tests": [
+        {
+          "args": [
+            "v 2.8 and 5.2"
+          ],
+          "expected": 2.8
+        },
+        {
+          "args": [
+            "v 8.4 and 1.1"
+          ],
+          "expected": 1.1
+        },
+        {
+          "args": [
+            "v 4.9 and 3.3"
+          ],
+          "expected": 3.3
+        },
+        {
+          "args": [
+            "v 0.2 and 8.5"
+          ],
+          "expected": 0.2
+        },
+        {
+          "args": [
+            "v 9.9 and 7.1"
+          ],
+          "expected": 7.1
+        },
+        {
+          "args": [
+            "v 6.0 and 1.8"
+          ],
+          "expected": 1.8
+        }
+      ],
+      "intent": "regex math extraction aggregate min float fabs",
+      "name": "dev20261031_0_regex",
+      "source": "def dev20261031_0_regex(x):\n    return min(math.fabs(float(t)) for t in re.findall(r'\\d[.]\\d+', x))\n",
+      "transfer": "operation"
+    }
+  ],
+  "training": [
+    {
+      "domain": [
+        [
+          -3
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            -3
+          ],
+          "expected": 97
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": 77
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": 329
+        }
+      ],
+      "family": "polynomial",
+      "hidden_tests": [
+        {
+          "args": [
+            -11
+          ],
+          "expected": 1273
+        },
+        {
+          "args": [
+            -1
+          ],
+          "expected": 23
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": 19
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": 223
+        },
+        {
+          "args": [
+            19
+          ],
+          "expected": 4123
+        }
+      ],
+      "intent": "polynomial score",
+      "name": "train_polynomial0",
+      "source": "def train_polynomial0(x):\n    return x*x*11+x*7+19\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          -3
+        ],
+        [
+          2
+        ],
+        [
+          5
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            -3
+          ],
+          "expected": 115
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": 85
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": 379
+        }
+      ],
+      "family": "polynomial",
+      "hidden_tests": [
+        {
+          "args": [
+            -11
+          ],
+          "expected": 1515
+        },
+        {
+          "args": [
+            -1
+          ],
+          "expected": 25
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": 19
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": 255
+        },
+        {
+          "args": [
+            19
+          ],
+          "expected": 4845
+        }
+      ],
+      "intent": "polynomial score",
+      "name": "train_polynomial1",
+      "source": "def train_polynomial1(x):\n    return x*x*13+x*7+19\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " A b "
+        ],
+        [
+          " c-D "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " A b "
+          ],
+          "expected": "a_b"
+        },
+        {
+          "args": [
+            " c-D "
+          ],
+          "expected": "c-d"
+        }
+      ],
+      "family": "normalize",
+      "hidden_tests": [
+        {
+          "args": [
+            " z-Z_ "
+          ],
+          "expected": "z-z_"
+        },
+        {
+          "args": [
+            " t u-V "
+          ],
+          "expected": "t_u-v"
+        },
+        {
+          "args": [
+            "Aa  "
+          ],
+          "expected": "aa"
+        }
+      ],
+      "intent": "normalize text",
+      "name": "train_normalize0",
+      "source": "def train_normalize0(x):\n    return x.strip().lower().replace(' ', '_')\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " A b "
+        ],
+        [
+          " c-D "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " A b "
+          ],
+          "expected": "A B"
+        },
+        {
+          "args": [
+            " c-D "
+          ],
+          "expected": "C/D"
+        }
+      ],
+      "family": "normalize",
+      "hidden_tests": [
+        {
+          "args": [
+            " z-Z_ "
+          ],
+          "expected": "Z/Z_"
+        },
+        {
+          "args": [
+            " t u-V "
+          ],
+          "expected": "T U/V"
+        },
+        {
+          "args": [
+            "Aa  "
+          ],
+          "expected": "AA"
+        }
+      ],
+      "intent": "normalize text",
+      "name": "train_normalize1",
+      "source": "def train_normalize1(x):\n    return x.strip().upper().replace('-', '/')\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " -3 ,, 11"
+        ],
+        [
+          " 4 ,7, 2 "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " -3 ,, 11"
+          ],
+          "expected": 8
+        },
+        {
+          "args": [
+            " 4 ,7, 2 "
+          ],
+          "expected": 13
+        }
+      ],
+      "family": "parse_aggregate",
+      "hidden_tests": [
+        {
+          "args": [
+            "10,,-4"
+          ],
+          "expected": 6
+        },
+        {
+          "args": [
+            "0,7,2"
+          ],
+          "expected": 9
+        }
+      ],
+      "intent": "normalize filter parse aggregate",
+      "name": "train_parse_aggregate0",
+      "source": "def train_parse_aggregate0(x):\n    return sum(int(t.strip()) for t in x.split(',') if t.strip())\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " -3 ;; 11"
+        ],
+        [
+          " 4 ;7; 2 "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " -3 ;; 11"
+          ],
+          "expected": 11.0
+        },
+        {
+          "args": [
+            " 4 ;7; 2 "
+          ],
+          "expected": 7.0
+        }
+      ],
+      "family": "parse_aggregate",
+      "hidden_tests": [
+        {
+          "args": [
+            "10;;-4"
+          ],
+          "expected": 10.0
+        },
+        {
+          "args": [
+            "0;7;2"
+          ],
+          "expected": 7.0
+        }
+      ],
+      "intent": "normalize filter parse aggregate",
+      "name": "train_parse_aggregate1",
+      "source": "def train_parse_aggregate1(x):\n    return max(float(t.strip()) for t in x.split(';') if t.strip())\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " -3 ,, 11"
+        ],
+        [
+          " 4 ,7, 2 "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " -3 ,, 11"
+          ],
+          "expected": 8
+        },
+        {
+          "args": [
+            " 4 ,7, 2 "
+          ],
+          "expected": 13
+        }
+      ],
+      "family": "inner_structure",
+      "hidden_tests": [
+        {
+          "args": [
+            "10,,-4"
+          ],
+          "expected": 6
+        },
+        {
+          "args": [
+            "0,7,2"
+          ],
+          "expected": 9
+        }
+      ],
+      "intent": "normalize filter parse numeric aggregate",
+      "name": "train_inner_structure0",
+      "source": "def train_inner_structure0(x):\n    return sum(int(t.strip()) for t in x.split(',') if t.strip())\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          " -3 ;; 11"
+        ],
+        [
+          " 4 ;7; 2 "
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            " -3 ;; 11"
+          ],
+          "expected": 22
+        },
+        {
+          "args": [
+            " 4 ;7; 2 "
+          ],
+          "expected": 14
+        }
+      ],
+      "family": "inner_structure",
+      "hidden_tests": [
+        {
+          "args": [
+            "10;;-4"
+          ],
+          "expected": 20
+        },
+        {
+          "args": [
+            "0;7;2"
+          ],
+          "expected": 14
+        }
+      ],
+      "intent": "normalize filter parse numeric aggregate",
+      "name": "train_inner_structure1",
+      "source": "def train_inner_structure1(x):\n    return max(int(t.strip()) * 2 for t in x.split(';') if t.strip())\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            1
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            3
+          ],
+          "expected": "red"
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": "blue"
+        }
+      ],
+      "family": "conditional",
+      "hidden_tests": [
+        {
+          "args": [
+            -10
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -9
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -8
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -7
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -6
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -5
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -4
+          ],
+          "expected": "red"
+        },
+        {
+          "args": [
+            -3
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -2
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            -1
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            1
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            3
+          ],
+          "expected": "red"
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            6
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            9
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": "red"
+        },
+        {
+          "args": [
+            11
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            12
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            13
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            14
+          ],
+          "expected": "blue"
+        },
+        {
+          "args": [
+            15
+          ],
+          "expected": "blue"
+        }
+      ],
+      "intent": "conditional bucket labels",
+      "name": "train_conditional0",
+      "source": "def train_conditional0(x):\n    return 'red' if x % 7 == 3 else 'blue'\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          8
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            1
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            3
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": "hot"
+        }
+      ],
+      "family": "conditional",
+      "hidden_tests": [
+        {
+          "args": [
+            -10
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            -9
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            -8
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            -7
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            -6
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            -5
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            -4
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            -3
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            -2
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            -1
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            0
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            1
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            2
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            3
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            4
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            5
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            6
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            7
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            8
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            9
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            10
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            11
+          ],
+          "expected": "cold"
+        },
+        {
+          "args": [
+            12
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            13
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            14
+          ],
+          "expected": "hot"
+        },
+        {
+          "args": [
+            15
+          ],
+          "expected": "cold"
+        }
+      ],
+      "intent": "conditional bucket labels",
+      "name": "train_conditional1",
+      "source": "def train_conditional1(x):\n    return 'hot' if x % 5 >= 2 else 'cold'\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          "id 9 and 25"
+        ],
+        [
+          "id 4 and 36"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            "id 9 and 25"
+          ],
+          "expected": 8
+        },
+        {
+          "args": [
+            "id 4 and 36"
+          ],
+          "expected": 8
+        }
+      ],
+      "family": "regex_math",
+      "hidden_tests": [
+        {
+          "args": [
+            "v 16 and 49"
+          ],
+          "expected": 11
+        },
+        {
+          "args": [
+            "v 64 and 1"
+          ],
+          "expected": 9
+        }
+      ],
+      "intent": "regex math extraction aggregate",
+      "name": "train_regex_math0",
+      "source": "def train_regex_math0(x):\n    return sum(math.isqrt(int(t)) for t in re.findall(r'\\d+', x))\n",
+      "transfer": "constant"
+    },
+    {
+      "domain": [
+        [
+          "v 2.8 and 5.2"
+        ],
+        [
+          "v 8.4 and 1.1"
+        ]
+      ],
+      "examples": [
+        {
+          "args": [
+            "v 2.8 and 5.2"
+          ],
+          "expected": 5
+        },
+        {
+          "args": [
+            "v 8.4 and 1.1"
+          ],
+          "expected": 8
+        }
+      ],
+      "family": "regex_math",
+      "hidden_tests": [
+        {
+          "args": [
+            "v 4.9 and 3.3"
+          ],
+          "expected": 4
+        },
+        {
+          "args": [
+            "v 9.9 and 7.1"
+          ],
+          "expected": 9
+        }
+      ],
+      "intent": "regex math extraction aggregate",
+      "name": "train_regex_math1",
+      "source": "def train_regex_math1(x):\n    return max(math.floor(float(t)) for t in re.findall(r'\\d[.]\\d+', x))\n",
+      "transfer": "constant"
+    }
+  ]
+}

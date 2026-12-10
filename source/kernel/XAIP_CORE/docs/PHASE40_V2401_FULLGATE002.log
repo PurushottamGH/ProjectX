@@ -1,0 +1,488 @@
+........................................................................ [  0%]
+...................................s........s........................... [  1%]
+........................................................................ [  2%]
+........................................................................ [  3%]
+........................................................................ [  4%]
+........................................................................ [  4%]
+........................................................................ [  5%]
+........................................................................ [  6%]
+........................................................................ [  7%]
+........................................................................ [  8%]
+........................................................................ [  9%]
+........................................................................ [  9%]
+........................................................................ [ 10%]
+........................................................................ [ 11%]
+........................................................................ [ 12%]
+........................................................................ [ 13%]
+........................................................................ [ 14%]
+........................................................................ [ 14%]
+........................................................................ [ 15%]
+........................................................................ [ 16%]
+........................................................................ [ 17%]
+........................................................................ [ 18%]
+........................................................................ [ 18%]
+........................................................................ [ 19%]
+........................................................................ [ 20%]
+........................................................................ [ 21%]
+........................................................................ [ 22%]
+........................................................................ [ 23%]
+........................................................................ [ 23%]
+........................................................................ [ 24%]
+........................................................................ [ 25%]
+........................................................................ [ 26%]
+........................................................................ [ 27%]
+........................................................................ [ 28%]
+........................................................................ [ 28%]
+........................................................................ [ 29%]
+........................................................................ [ 30%]
+........................................................................ [ 31%]
+........................................................................ [ 32%]
+........................................................................ [ 32%]
+........................................................................ [ 33%]
+........................................................................ [ 34%]
+........................................................................ [ 35%]
+........................................................................ [ 36%]
+........................................................................ [ 37%]
+........................................................................ [ 37%]
+........................................................................ [ 38%]
+........................................................................ [ 39%]
+........................................................................ [ 40%]
+........................................................................ [ 41%]
+........................................................................ [ 42%]
+........................................................................ [ 42%]
+........................s............................................... [ 43%]
+........................................................................ [ 44%]
+........................................................................ [ 45%]
+........................................................................ [ 46%]
+........................................................................ [ 46%]
+........................................................................ [ 47%]
+........................................................................ [ 48%]
+........................................................................ [ 49%]
+........................................................................ [ 50%]
+........................................................................ [ 51%]
+........................................................................ [ 51%]
+........................................................................ [ 52%]
+........................................................................ [ 53%]
+........................................................................ [ 54%]
+........................................................................ [ 55%]
+........................................................................ [ 56%]
+........................................................................ [ 56%]
+........................................................................ [ 57%]
+........................................................................ [ 58%]
+........................................................................ [ 59%]
+........................................................................ [ 60%]
+........................................................................ [ 61%]
+........................................................................ [ 61%]
+........................................................................ [ 62%]
+........................................................................ [ 63%]
+........................................................................ [ 64%]
+........................................................................ [ 65%]
+........................................................................ [ 65%]
+........................................................................ [ 66%]
+........................................................................ [ 67%]
+........................................................................ [ 68%]
+........................................................................ [ 69%]
+........................................................................ [ 70%]
+........................................................................ [ 70%]
+........................................................................ [ 71%]
+........................................................................ [ 72%]
+........................................................................ [ 73%]
+........................................................................ [ 74%]
+........................................................................ [ 75%]
+........................................................................ [ 75%]
+........................................................................ [ 76%]
+........................................................................ [ 77%]
+........................................................................ [ 78%]
+........................................................................ [ 79%]
+........................................................................ [ 79%]
+........................................................................ [ 80%]
+........................................................................ [ 81%]
+........................................................................ [ 82%]
+........................................................................ [ 83%]
+........................................................................ [ 84%]
+........................................................................ [ 84%]
+........................................................................ [ 85%]
+........................................................................ [ 86%]
+........................................................................ [ 87%]
+........................................................................ [ 88%]
+........................................................................ [ 89%]
+........................................................................ [ 89%]
+........................................................................ [ 90%]
+........................................................................ [ 91%]
+........................................................................ [ 92%]
+........................................................................ [ 93%]
+........................................................................ [ 93%]
+........................................................................ [ 94%]
+........................................................................ [ 95%]
+........................................................................ [ 96%]
+........................................................................ [ 97%]
+........................................................................ [ 98%]
+........................................................................ [ 98%]
+........................................................................ [ 99%]
+....................                                                     [100%]
+8729 passed, 3 skipped in 2952.93s (0:49:12)
+{"bytes": 8569480, "members": 640, "merged": true}
+PASS: physical repository hygiene: Documents\ProjectX
+272 files; 74 folders; 92049929 bytes
+Whole-tree limits: <= 410 files; < 146800640 bytes (140 MiB)
+Excluded: normal root .git/ only
+Scan complete: True
+Per top-level entry:
+Category active: 210 files; 57834412 bytes; limits <= 250 files, < 67108864 bytes
+Category historical: 12 files; 33548678 bytes; limits <= 15 files, < 33554432 bytes
+Category memory: 21 files; 450270 bytes; limits <= 60 files, < 33554432 bytes
+Category recovery: 29 files; 216569 bytes; limits <= 60 files, < 67108864 bytes
+  .gitignore: 1 files; 0 folders; 291 bytes
+  AGENTS.md: 1 files; 0 folders; 20925 bytes
+  README.md: 1 files; 0 folders; 6106 bytes
+  XAIP_CORE: 207 files; 26 folders; 57807090 bytes
+  brain: 50 files; 47 folders; 666839 bytes
+  releases: 12 files; 1 folders; 33548678 bytes
+Files (exact stat lengths):
+  .gitignore: 291 bytes
+  AGENTS.md: 20925 bytes
+  README.md: 6106 bytes
+  XAIP_CORE/.gitignore: 70 bytes
+  XAIP_CORE/README.md: 7285 bytes
+  XAIP_CORE/dist/xaip_core-24.0.0-py3-none-any.whl: 804425 bytes
+  XAIP_CORE/docs/API.md: 27752 bytes
+  XAIP_CORE/docs/PHASE34_REPORT.md: 3330 bytes
+  XAIP_CORE/docs/PHASE34_VERIFICATION.json: 8375 bytes
+  XAIP_CORE/docs/PHASE40_PRIOR_VALIDATION_EVIDENCE.tar.xz: 25009964 bytes
+  XAIP_CORE/docs/PHASE40_REPORT.md: 25960 bytes
+  XAIP_CORE/docs/PHASE40_REV14_VALIDATION_EVIDENCE.tar.xz: 10339580 bytes
+  XAIP_CORE/docs/PHASE40_REV15_VALIDATION_EVIDENCE.tar.xz: 8569480 bytes
+  XAIP_CORE/docs/PHASE40_REV16_CHROME_NEGATIVE_EVIDENCE.tar.xz: 69072 bytes
+  XAIP_CORE/docs/PHASE40_REV16_PREWORK_EVIDENCE.tar.xz: 725104 bytes
+  XAIP_CORE/docs/PHASE40_REV17_CHROME_NEGATIVE_EVIDENCE.tar.xz: 1153036 bytes
+  XAIP_CORE/docs/PHASE40_REV18_DEV_DIAGNOSTIC.json: 97352 bytes
+  XAIP_CORE/docs/PHASE40_REV18_DEV_SERVER_TRACE.json: 83856 bytes
+  XAIP_CORE/docs/PHASE40_REV18_FULLGATE001_NEGATIVE_EVIDENCE.tar.xz: 2607244 bytes
+  XAIP_CORE/docs/PHASE40_REV18_FULLGATE003.log: 13610 bytes
+  XAIP_CORE/docs/PHASE40_REV18_FULLGATE004.log: 19858 bytes
+  XAIP_CORE/docs/PHASE40_REV18_FULLGATE005.log: 67904 bytes
+  XAIP_CORE/docs/PHASE40_V2401_CHROME_EVIDENCE.tar.xz: 1673468 bytes
+  XAIP_CORE/docs/PHASE40_V2401_FULLGATE001_NEGATIVE.txt: 1912 bytes
+  XAIP_CORE/docs/PHASE40_VERIFICATION.json: 975805 bytes
+  XAIP_CORE/docs/POSTACCEPTANCE_AUDIT_REV15_CHROME.md: 10823 bytes
+  XAIP_CORE/docs/POSTACCEPTANCE_AUDIT_REV16_CHROME.md: 5581 bytes
+  XAIP_CORE/docs/POSTACCEPTANCE_AUDIT_REV17_CHROME.md: 5226 bytes
+  XAIP_CORE/docs/POSTACCEPTANCE_AUDIT_REV17_CHROME_ADDENDUM.md: 3431 bytes
+  XAIP_CORE/docs/POSTACCEPTANCE_AUDIT_V2401_CHROME.md: 6621 bytes
+  XAIP_CORE/docs/POSTACCEPTANCE_AUDIT_V2401_FULLGATE.md: 3423 bytes
+  XAIP_CORE/docs/phase40/FROZEN_EVALUATION_REV15.json: 79344 bytes
+  XAIP_CORE/docs/phase40/REV15_EXECUTION_LOCK.json: 640148 bytes
+  XAIP_CORE/pyproject.toml: 693 bytes
+  XAIP_CORE/rust_core/Cargo.toml: 212 bytes
+  XAIP_CORE/rust_core/src/lib.rs: 18065 bytes
+  XAIP_CORE/src/xaip/__init__.py: 178 bytes
+  XAIP_CORE/src/xaip/__main__.py: 150 bytes
+  XAIP_CORE/src/xaip/action/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/action/controller.py: 22394 bytes
+  XAIP_CORE/src/xaip/action/economics.py: 1048 bytes
+  XAIP_CORE/src/xaip/cli.py: 57360 bytes
+  XAIP_CORE/src/xaip/cognition/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/cognition/agent.py: 101884 bytes
+  XAIP_CORE/src/xaip/cognition/autopilot.py: 56935 bytes
+  XAIP_CORE/src/xaip/cognition/brain_server.py: 86454 bytes
+  XAIP_CORE/src/xaip/cognition/brain_workspace.py: 33342 bytes
+  XAIP_CORE/src/xaip/cognition/compaction.py: 15155 bytes
+  XAIP_CORE/src/xaip/cognition/companion.py: 246008 bytes
+  XAIP_CORE/src/xaip/cognition/diagnosis.py: 41773 bytes
+  XAIP_CORE/src/xaip/cognition/epistemics.py: 1817 bytes
+  XAIP_CORE/src/xaip/cognition/experience.py: 16478 bytes
+  XAIP_CORE/src/xaip/cognition/inquiry.py: 3365 bytes
+  XAIP_CORE/src/xaip/cognition/keywords.py: 1528 bytes
+  XAIP_CORE/src/xaip/cognition/knowledge.py: 37236 bytes
+  XAIP_CORE/src/xaip/cognition/knowledge_identity.py: 42787 bytes
+  XAIP_CORE/src/xaip/cognition/local_proposer.py: 26633 bytes
+  XAIP_CORE/src/xaip/cognition/memory_search.py: 15142 bytes
+  XAIP_CORE/src/xaip/cognition/pending_inquiry.py: 11403 bytes
+  XAIP_CORE/src/xaip/cognition/projectx_runtime.py: 177637 bytes
+  XAIP_CORE/src/xaip/cognition/relational_analysis.py: 13021 bytes
+  XAIP_CORE/src/xaip/cognition/sovereign.py: 25498 bytes
+  XAIP_CORE/src/xaip/cognition/system1_bridge.py: 21950 bytes
+  XAIP_CORE/src/xaip/cognition/wake_sleep.py: 20278 bytes
+  XAIP_CORE/src/xaip/cognition/workflow_learning.py: 26148 bytes
+  XAIP_CORE/src/xaip/cognition/workspace.py: 33567 bytes
+  XAIP_CORE/src/xaip/computer_tools.py: 47131 bytes
+  XAIP_CORE/src/xaip/curriculum.py: 26139 bytes
+  XAIP_CORE/src/xaip/directory_perception.py: 42022 bytes
+  XAIP_CORE/src/xaip/environment/__init__.py: 407 bytes
+  XAIP_CORE/src/xaip/environment/atomic_files.py: 1592 bytes
+  XAIP_CORE/src/xaip/environment/computer_control.py: 181051 bytes
+  XAIP_CORE/src/xaip/environment/concept_learning.py: 8925 bytes
+  XAIP_CORE/src/xaip/environment/containment.py: 76451 bytes
+  XAIP_CORE/src/xaip/environment/dataflow_repair.py: 23937 bytes
+  XAIP_CORE/src/xaip/environment/file_repair.py: 22450 bytes
+  XAIP_CORE/src/xaip/environment/imperative_schema.py: 21474 bytes
+  XAIP_CORE/src/xaip/environment/learning_synthesis.py: 49876 bytes
+  XAIP_CORE/src/xaip/environment/ordered_repair_runtime.py: 8308 bytes
+  XAIP_CORE/src/xaip/environment/preconditions.py: 13081 bytes
+  XAIP_CORE/src/xaip/environment/proposal_airlock.py: 17765 bytes
+  XAIP_CORE/src/xaip/environment/pure_stdlib.py: 7662 bytes
+  XAIP_CORE/src/xaip/environment/python_sandbox.py: 239833 bytes
+  XAIP_CORE/src/xaip/environment/realtime.py: 15721 bytes
+  XAIP_CORE/src/xaip/environment/relational_sandbox.py: 29210 bytes
+  XAIP_CORE/src/xaip/environment/rust_accelerator.py: 41263 bytes
+  XAIP_CORE/src/xaip/environment/schema_learning.py: 59508 bytes
+  XAIP_CORE/src/xaip/environment/search_budget.py: 2484 bytes
+  XAIP_CORE/src/xaip/environment/tool_composition.py: 23867 bytes
+  XAIP_CORE/src/xaip/environment/value_search.py: 18756 bytes
+  XAIP_CORE/src/xaip/environment/workflow_synthesis.py: 3463 bytes
+  XAIP_CORE/src/xaip/environment/workspace_program_runtime.py: 17047 bytes
+  XAIP_CORE/src/xaip/environment/xworld.py: 7012 bytes
+  XAIP_CORE/src/xaip/instructions.py: 15519 bytes
+  XAIP_CORE/src/xaip/kernel/COMPONENT_REGISTRY.json: 11264 bytes
+  XAIP_CORE/src/xaip/kernel/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/kernel/kernel.py: 19039 bytes
+  XAIP_CORE/src/xaip/kernel/permissions.py: 392 bytes
+  XAIP_CORE/src/xaip/language/__init__.py: 33 bytes
+  XAIP_CORE/src/xaip/language/interface.py: 56156 bytes
+  XAIP_CORE/src/xaip/language/native_cortex.py: 105223 bytes
+  XAIP_CORE/src/xaip/language/phrases.py: 35923 bytes
+  XAIP_CORE/src/xaip/language/read_permissions.py: 16823 bytes
+  XAIP_CORE/src/xaip/language/table_semantics.py: 38247 bytes
+  XAIP_CORE/src/xaip/language/task_semantics.py: 38146 bytes
+  XAIP_CORE/src/xaip/language/workspace_clauses.py: 8624 bytes
+  XAIP_CORE/src/xaip/language/workspace_programs.py: 31648 bytes
+  XAIP_CORE/src/xaip/language/workspace_table_queries.py: 24526 bytes
+  XAIP_CORE/src/xaip/language/writer.py: 19977 bytes
+  XAIP_CORE/src/xaip/learning/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/learning/development.py: 66463 bytes
+  XAIP_CORE/src/xaip/learning/native_ranker.py: 11915 bytes
+  XAIP_CORE/src/xaip/learning/search_prior.py: 10016 bytes
+  XAIP_CORE/src/xaip/memory/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/memory/stores.py: 5372 bytes
+  XAIP_CORE/src/xaip/module_audit.py: 16143 bytes
+  XAIP_CORE/src/xaip/native/projectx_rust_core.dll: 137728 bytes
+  XAIP_CORE/src/xaip/perception/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/perception/perception.py: 1194 bytes
+  XAIP_CORE/src/xaip/planning/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/planning/mission_planner.py: 121079 bytes
+  XAIP_CORE/src/xaip/planning/planner.py: 4166 bytes
+  XAIP_CORE/src/xaip/planning/task_types.py: 1771 bytes
+  XAIP_CORE/src/xaip/python_tools.py: 39354 bytes
+  XAIP_CORE/src/xaip/self_model/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/self_model/self_model.py: 15534 bytes
+  XAIP_CORE/src/xaip/world_model/__init__.py: 0 bytes
+  XAIP_CORE/src/xaip/world_model/model.py: 36775 bytes
+  XAIP_CORE/tests/_integration_session.py: 3277 bytes
+  XAIP_CORE/tests/_kernel_worker.py: 1009 bytes
+  XAIP_CORE/tests/_kernel_workload.py: 749 bytes
+  XAIP_CORE/tests/_learner_worker.py: 5750 bytes
+  XAIP_CORE/tests/_runners.py: 4238 bytes
+  XAIP_CORE/tests/conftest.py: 29698 bytes
+  XAIP_CORE/tests/fixtures/beyond_v16_gauntlet.py: 11640 bytes
+  XAIP_CORE/tests/fixtures/phase30_fixtures.py: 4001 bytes
+  XAIP_CORE/tests/fixtures/phase31_fixtures.py: 5476 bytes
+  XAIP_CORE/tests/fixtures/phase33_release_checks.py: 8310 bytes
+  XAIP_CORE/tests/fixtures/phase34_artifact_store.py: 27580 bytes
+  XAIP_CORE/tests/fixtures/phase34_live_checks.py: 13155 bytes
+  XAIP_CORE/tests/fixtures/phase34_release_checks.py: 15783 bytes
+  XAIP_CORE/tests/fixtures/phase34_research.py: 4755 bytes
+  XAIP_CORE/tests/fixtures/public_benchmark.json: 29577 bytes
+  XAIP_CORE/tests/test_configurable_cost.py: 2281 bytes
+  XAIP_CORE/tests/test_contracts.py: 3853 bytes
+  XAIP_CORE/tests/test_controlled_learning.py: 752 bytes
+  XAIP_CORE/tests/test_decision_costs.py: 1025 bytes
+  XAIP_CORE/tests/test_experiment_protocol.py: 1955 bytes
+  XAIP_CORE/tests/test_integration.py: 3046 bytes
+  XAIP_CORE/tests/test_kernel.py: 8073 bytes
+  XAIP_CORE/tests/test_language.py: 3720 bytes
+  XAIP_CORE/tests/test_loop.py: 3821 bytes
+  XAIP_CORE/tests/test_modules.py: 6551 bytes
+  XAIP_CORE/tests/test_monorepo_hygiene.py: 27124 bytes
+  XAIP_CORE/tests/test_natural_language.py: 2261 bytes
+  XAIP_CORE/tests/test_package_isolation.py: 1708 bytes
+  XAIP_CORE/tests/test_rev2_domains_inquiry.py: 7964 bytes
+  XAIP_CORE/tests/test_rev2_mutations.py: 4869 bytes
+  XAIP_CORE/tests/test_rev2_schemas.py: 5730 bytes
+  XAIP_CORE/tests/test_rev3_development.py: 2936 bytes
+  XAIP_CORE/tests/test_rev3_engine_review_fixes.py: 757 bytes
+  XAIP_CORE/tests/test_rev3_frontier_prior.py: 6890 bytes
+  XAIP_CORE/tests/test_rev3_schema_induction.py: 11088 bytes
+  XAIP_CORE/tests/test_rev3_value_search.py: 4033 bytes
+  XAIP_CORE/tests/test_rev4_inner_composition.py: 755 bytes
+  XAIP_CORE/tests/test_rev4_retention_efficiency.py: 758 bytes
+  XAIP_CORE/tests/test_revision2.py: 5973 bytes
+  XAIP_CORE/tests/test_revision3.py: 3847 bytes
+  XAIP_CORE/tests/test_upgrades.py: 3681 bytes
+  XAIP_CORE/tests/test_v020_upgrades.py: 12389 bytes
+  XAIP_CORE/tests/test_v030_realtime.py: 746 bytes
+  XAIP_CORE/tests/test_v040_containment_and_practice.py: 762 bytes
+  XAIP_CORE/tests/test_v050_relational_and_incident.py: 761 bytes
+  XAIP_CORE/tests/test_v060_autonomous_workspace.py: 723 bytes
+  XAIP_CORE/tests/test_v070_resumable_and_antireplay.py: 762 bytes
+  XAIP_CORE/tests/test_v080_multislip_and_durable_epochs.py: 766 bytes
+  XAIP_CORE/tests/test_v090_epoch_oracle_and_rskill_reliability.py: 773 bytes
+  XAIP_CORE/tests/test_v1000_sovereign_master_release.py: 729 bytes
+  XAIP_CORE/tests/test_v100_code_repair_and_compositional_rskill.py: 739 bytes
+  XAIP_CORE/tests/test_v1100_deep_code_learning_bottomup_synthesis_and_knowledge.py: 755 bytes
+  XAIP_CORE/tests/test_v110_auto_repair_and_workflow.py: 727 bytes
+  XAIP_CORE/tests/test_v120_tool_invention_and_reuse.py: 762 bytes
+  XAIP_CORE/tests/test_v1300_phrase_templates.py: 755 bytes
+  XAIP_CORE/tests/test_v1300_real_workflow_upgrade.py: 760 bytes
+  XAIP_CORE/tests/test_v1300_wake_sleep.py: 13059 bytes
+  XAIP_CORE/tests/test_v1400_imperative_schemas_relational_sql_and_dataflow.py: 750 bytes
+  XAIP_CORE/tests/test_v1500_system1_airlock_distillation_and_brain_cycle.py: 783 bytes
+  XAIP_CORE/tests/test_v1600_brain_server.py: 11671 bytes
+  XAIP_CORE/tests/test_v1600_local_proposer.py: 12463 bytes
+  XAIP_CORE/tests/test_v1600_schema_transfer.py: 6441 bytes
+  XAIP_CORE/tests/test_v1700_mission_planner_web_mind_and_endpoint_proposer.py: 785 bytes
+  XAIP_CORE/tests/test_v1800_knowledge_and_composition.py: 713 bytes
+  XAIP_CORE/tests/test_v1800_permissions_and_interfaces.py: 3603 bytes
+  XAIP_CORE/tests/test_v1800_projectx_workspace_and_recovery.py: 725 bytes
+  XAIP_CORE/tests/test_v1900_rust_accelerator_learning_and_os.py: 1176 bytes
+  XAIP_CORE/tests/test_v2000_world_model_standing_goals_and_rust_pipeline.py: 783 bytes
+  XAIP_CORE/tests/test_v200_sovereign_autonomy.py: 721 bytes
+  XAIP_CORE/tests/test_v2100_preferences_mission_simulation_and_rust_scan.py: 783 bytes
+  XAIP_CORE/tests/test_v2200_conversations_corrections_and_composable_semantics.py: 779 bytes
+  XAIP_CORE/tests/test_v2300_adaptive_missions_replanning_and_calibration.py: 73724 bytes
+  XAIP_CORE/tests/test_v2400_integrated_companion_speech_and_transfer.py: 1249303 bytes
+  XAIP_CORE/tests/test_v2401_capacity_guard.py: 3085 bytes
+  XAIP_CORE/tests/test_v300_artificial_intelligent_person.py: 732 bytes
+  XAIP_CORE/tests/test_v400_self_training_and_cli.py: 2242 bytes
+  XAIP_CORE/tests/test_v500_autonomous_software_engineer.py: 731 bytes
+  XAIP_CORE/tests/test_v600_zero_goal_and_counterfactual_engineer.py: 740 bytes
+  XAIP_CORE/tests/test_v700_classes_repair_plans_and_memory_search.py: 741 bytes
+  XAIP_CORE/tests/test_v800_cross_module_classes_batch_autopilot_and_compaction.py: 754 bytes
+  XAIP_CORE/tools/repo_hygiene.py: 10002 bytes
+  XAIP_CORE/tools/verify_repository.ps1: 5780 bytes
+  brain/.brain-key: 32 bytes
+  brain/BRAIN_STATUS.md: 6870 bytes
+  brain/MISSION_REPORT.md: 170293 bytes
+  brain/brain.json: 269565 bytes
+  brain/inbox/docs/policy_v1.md: 40 bytes
+  brain/inbox/docs/policy_v2.md: 40 bytes
+  brain/inbox/projects/billing_service/calc.py: 203 bytes
+  brain/inbox/projects/cycle3_local_pipeline/fee_math.py: 202 bytes
+  brain/inbox/projects/cycle3_local_pipeline/invoice.py: 257 bytes
+  brain/inbox/projects/cycle5_mission/dispatcher.py: 206 bytes
+  brain/inbox/projects/cycle5_mission/normalizer.py: 174 bytes
+  brain/inbox/projects/cycle6_messy_drop/agenda.md: 15 bytes
+  brain/inbox/projects/cycle6_messy_drop/backup.zip: 28 bytes
+  brain/inbox/projects/cycle6_messy_drop/items.csv: 20 bytes
+  brain/inbox/projects/cycle6_messy_drop/notes.txt: 29 bytes
+  brain/inbox/projects/cycle6_messy_drop/safe_project/helper.py: 10 bytes
+  brain/inbox/projects/cycle6_messy_drop/safe_project/main.py: 38 bytes
+  brain/inbox/proposals.jsonl: 1712 bytes
+  brain/inbox/tables/orders.csv: 43 bytes
+  brain/inbox/tables/refunds.json: 61 bytes
+  brain/inbox_state.json: 432 bytes
+  brain/recovery/phase40-completed-private-key-bundle/.brain-key: 40960 bytes
+  brain/recovery/phase40-tail001-suspended/RESTORE_PATHS.json: 12387 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/GENUINE_OWNER_PRESERVING_RECOVERY.json: 405 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/.brain-key: 32 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/.companion-writer.lock: 1 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/BRAIN_STATUS.md: 652 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/brain.json: 134235 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/inbox/proposals.jsonl: 0 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/inbox_state.json: 30 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/8fcac5ef9e8640609fa8519b92120768/blobs/74d3efc4b8475411d945bd93c3e6b7b5ae5b94541fb890bb7ddb21688b13b1ce.blob: 1241 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/8fcac5ef9e8640609fa8519b92120768/blobs/783bc89169fa75e2bd97f53b011bcf968e7664649be91d5eebc944c990c2c469.blob: 293 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/8fcac5ef9e8640609fa8519b92120768/blobs/e8d243ae5d48cb4752fed62f3aacaaf5db6b24f5197581935babf9faa05cacf9.blob: 911 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/8fcac5ef9e8640609fa8519b92120768/journal.json: 6174 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/a6d212ef6fec4f0ba89f6dfdeed6bcc6/blobs/01a6bcb419113405f67a73af38e609b04b92b112f09cfddc28fc7c8e337fc6a6.blob: 869 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/a6d212ef6fec4f0ba89f6dfdeed6bcc6/blobs/4a31f8a329cdbbab944056fc992eeb5ab5c0b4a78c3bc34e6d7c4a59fd6cf3b6.blob: 7 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/a6d212ef6fec4f0ba89f6dfdeed6bcc6/blobs/783bc89169fa75e2bd97f53b011bcf968e7664649be91d5eebc944c990c2c469.blob: 293 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/a6d212ef6fec4f0ba89f6dfdeed6bcc6/journal.json: 4954 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/blobs/4a31f8a329cdbbab944056fc992eeb5ab5c0b4a78c3bc34e6d7c4a59fd6cf3b6.blob: 7 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/blobs/4cb54f64bc71afc43b580d53d5f03658197a31728413aff67b3d8892b6b4240e.blob: 7 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/blobs/80c1aef755b16ad320fa629ca0b2299ab6beff48673a09d8bfe68491efe3098c.blob: 293 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/blobs/c47c623c4e304447193eb9fb4be8dd0bdd76d378d7fa38f649bf99185ef72127.blob: 1466 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/journal.json: 8401 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/Archive/alpha.txt: 7 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/CLEANUP_SUMMARY.2.md: 293 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/CLEANUP_SUMMARY.md: 293 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/OWNER_EDIT_PRESERVED_FOR_RECOVERY.txt: 7 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/STRUCTURE_MANIFEST.2.json: 1466 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/STRUCTURE_MANIFEST.json: 869 bytes
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/docs/a.md: 16 bytes
+  releases/CONSOLIDATION_MANIFEST.json: 211162 bytes
+  releases/HISTORICAL_WHEELS.tar.xz: 1697528 bytes
+  releases/PHASE34_EVIDENCE.tar.xz: 4418336 bytes
+  releases/PHASE35_EVIDENCE.tar.xz: 21336 bytes
+  releases/PHASE36_EVIDENCE.tar.xz: 90672 bytes
+  releases/PHASE37_EVIDENCE.tar.xz: 169032 bytes
+  releases/PHASE38_EVIDENCE.tar.xz: 245064 bytes
+  releases/PHASE39_EVIDENCE.tar.xz: 816384 bytes
+  releases/PHASE40_REV3_EVIDENCE.tar.xz: 20844992 bytes
+  releases/PHASE40_REV7_EVIDENCE.tar.xz: 1222480 bytes
+  releases/PHASE40_REV8_EVIDENCE.tar.xz: 3744040 bytes
+  releases/PHASE40_REV9_PREWORK_EVIDENCE.tar.xz: 67652 bytes
+Folders:
+  XAIP_CORE/
+  XAIP_CORE/dist/
+  XAIP_CORE/docs/
+  XAIP_CORE/docs/phase40/
+  XAIP_CORE/docs/superpowers/
+  XAIP_CORE/docs/superpowers/plans/
+  XAIP_CORE/docs/superpowers/specs/
+  XAIP_CORE/rust_core/
+  XAIP_CORE/rust_core/src/
+  XAIP_CORE/src/
+  XAIP_CORE/src/xaip/
+  XAIP_CORE/src/xaip/action/
+  XAIP_CORE/src/xaip/cognition/
+  XAIP_CORE/src/xaip/environment/
+  XAIP_CORE/src/xaip/kernel/
+  XAIP_CORE/src/xaip/language/
+  XAIP_CORE/src/xaip/learning/
+  XAIP_CORE/src/xaip/memory/
+  XAIP_CORE/src/xaip/native/
+  XAIP_CORE/src/xaip/perception/
+  XAIP_CORE/src/xaip/planning/
+  XAIP_CORE/src/xaip/self_model/
+  XAIP_CORE/src/xaip/world_model/
+  XAIP_CORE/tests/
+  XAIP_CORE/tests/fixtures/
+  XAIP_CORE/tools/
+  brain/
+  brain/inbox/
+  brain/inbox/docs/
+  brain/inbox/projects/
+  brain/inbox/projects/billing_service/
+  brain/inbox/projects/cycle3_local_pipeline/
+  brain/inbox/projects/cycle5_mission/
+  brain/inbox/projects/cycle6_messy_drop/
+  brain/inbox/projects/cycle6_messy_drop/empty/
+  brain/inbox/projects/cycle6_messy_drop/safe_project/
+  brain/inbox/tables/
+  brain/recovery/
+  brain/recovery/phase40-completed-private-key-bundle/
+  brain/recovery/phase40-gate002-private-keys/
+  brain/recovery/phase40-gate002-private-keys/key1/
+  brain/recovery/phase40-gate002-private-keys/key2/
+  brain/recovery/phase40-gate002-private-keys/key3/
+  brain/recovery/phase40-gate002-private-keys/key4/
+  brain/recovery/phase40-tail001-private-keys/
+  brain/recovery/phase40-tail001-private-keys/closed1/
+  brain/recovery/phase40-tail001-private-keys/closed2/
+  brain/recovery/phase40-tail001-private-keys/closed3/
+  brain/recovery/phase40-tail001-private-keys/closed4/
+  brain/recovery/phase40-tail001-private-keys/closed5/
+  brain/recovery/phase40-tail001-private-keys/probe-22a7d1e686a0e0a1/
+  brain/recovery/phase40-tail001-private-keys/probe-2d42218b985383ce/
+  brain/recovery/phase40-tail001-private-keys/probe-776de66456ae4174/
+  brain/recovery/phase40-tail001-private-keys/probe-94870a510b4951f6/
+  brain/recovery/phase40-tail001-private-keys/probe-e839848dd6093209/
+  brain/recovery/phase40-tail001-suspended/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/inbox/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/inbox/docs/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/inbox/projects/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/inbox/tables/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/8fcac5ef9e8640609fa8519b92120768/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/8fcac5ef9e8640609fa8519b92120768/blobs/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/a6d212ef6fec4f0ba89f6dfdeed6bcc6/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/a6d212ef6fec4f0ba89f6dfdeed6bcc6/blobs/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/brain/recovery/03fb6433823ef1872b024c6e59e54c2c/d7fa8c328dcb4948bf62da918ff6559e/blobs/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/Archive/
+  brain/recovery/phase40-tail001-suspended/test_owner_edit_undo_quarantin0/work/docs/
+  releases/

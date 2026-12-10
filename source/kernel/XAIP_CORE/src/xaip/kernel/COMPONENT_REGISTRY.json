@@ -1,0 +1,461 @@
+{
+  "schema": "xaip-core-component-registry-v1",
+  "note": "Namespace ownership contract for the standalone xaip core package. Source: rev3 component registry.",
+  "components": [
+    {
+      "id": "KERNEL",
+      "purpose": "identity, logical clock, named RNG streams, event bus, session, config, versioning, audit log, state store, checkpoint/restore",
+      "inputs": [
+        "seed",
+        "config"
+      ],
+      "outputs": [
+        "tick",
+        "rng(stream)",
+        "event ids",
+        "state_hash",
+        "checkpoint files"
+      ],
+      "state": [
+        "kernel"
+      ],
+      "learning_rule": "none",
+      "connections": [
+        "all components"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [
+        "kernel"
+      ],
+      "update_frequency": "every tick / every write",
+      "observability": "audit log (hash-chained), state_hash, full_hash",
+      "tests": [
+        "tests/test_kernel.py"
+      ],
+      "failure_modes": [
+        "nondeterministic RNG",
+        "non-atomic checkpoint",
+        "corrupted checkpoint accepted",
+        "unknown version accepted"
+      ]
+    },
+    {
+      "id": "PERCEPTION",
+      "purpose": "validate Observation schema and produce a percept",
+      "inputs": [
+        "Observation"
+      ],
+      "outputs": [
+        "percept dict"
+      ],
+      "state": [],
+      "learning_rule": "none",
+      "connections": [
+        "WORKSPACE"
+      ],
+      "read": [],
+      "write": [],
+      "update_frequency": "per observation",
+      "observability": "trace.observation",
+      "tests": [
+        "tests/test_loop.py"
+      ],
+      "failure_modes": [
+        "malformed observation accepted",
+        "hidden fields passed through"
+      ]
+    },
+    {
+      "id": "WORKSPACE",
+      "purpose": "working memory for the current step: percept, goal, retrieved ids, plan, decision",
+      "inputs": [
+        "percept",
+        "goal",
+        "plan",
+        "decision"
+      ],
+      "outputs": [
+        "working state"
+      ],
+      "state": [
+        "working"
+      ],
+      "learning_rule": "overwrite per step (bounded)",
+      "connections": [
+        "PERCEPTION",
+        "CONTROLLER",
+        "PLANNER",
+        "LANGUAGE"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [
+        "working"
+      ],
+      "update_frequency": "per step",
+      "observability": "trace, working namespace",
+      "tests": [
+        "tests/test_loop.py"
+      ],
+      "failure_modes": [
+        "stale goal",
+        "unbounded growth"
+      ]
+    },
+    {
+      "id": "MEMORY",
+      "purpose": "typed record stores and operations store/retrieve/update/invalidate/supersede/revise/replay",
+      "inputs": [
+        "records from owners"
+      ],
+      "outputs": [
+        "records",
+        "memory read log"
+      ],
+      "state": [
+        "episodic",
+        "semantic",
+        "procedural",
+        "self_history",
+        "self_model",
+        "claims"
+      ],
+      "learning_rule": "none (substrate); owners decide content",
+      "connections": [
+        "LEARNING",
+        "SELF_MODEL",
+        "LANGUAGE",
+        "WORLD_MODEL"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [],
+      "update_frequency": "on owner call",
+      "observability": "audit records, record versions/provenance",
+      "tests": [
+        "tests/test_modules.py"
+      ],
+      "failure_modes": [
+        "deletion",
+        "provenance loss",
+        "write by non-owner"
+      ]
+    },
+    {
+      "id": "WORLD_MODEL",
+      "purpose": "predict next node and uncertainty for (node, action) from transition beliefs and inferred transitions",
+      "inputs": [
+        "semantic T|/I| records"
+      ],
+      "outputs": [
+        "prediction {next, p, source, uncertainty}"
+      ],
+      "state": [],
+      "learning_rule": "counts (via LEARNING)",
+      "connections": [
+        "PLANNER",
+        "LEARNING",
+        "LANGUAGE",
+        "SELF_MODEL"
+      ],
+      "read": [
+        "semantic"
+      ],
+      "write": [],
+      "update_frequency": "per query",
+      "observability": "trace.prediction",
+      "tests": [
+        "tests/test_modules.py"
+      ],
+      "failure_modes": [
+        "inferred edge treated as observed",
+        "slip-dominated argmax"
+      ]
+    },
+    {
+      "id": "RULES",
+      "purpose": "structural rule hypotheses (INV, COMM, IDEM, FIX) tested by prediction on first observation of each (node, action); inverse pairing; inferred transitions",
+      "inputs": [
+        "semantic T| facts",
+        "new observation"
+      ],
+      "outputs": [
+        "rule predictions",
+        "test outcomes",
+        "inferred edges"
+      ],
+      "state": [],
+      "learning_rule": "Beta(1,1) confirmations/disconfirmations (via LEARNING)",
+      "connections": [
+        "LEARNING",
+        "WORLD_MODEL"
+      ],
+      "read": [
+        "semantic"
+      ],
+      "write": [],
+      "update_frequency": "per new fact",
+      "observability": "audit REASON=rule_test, R| records",
+      "tests": [
+        "tests/test_modules.py"
+      ],
+      "failure_modes": [
+        "circular self-confirmation",
+        "repeated-test inflation",
+        "rule use without validation"
+      ]
+    },
+    {
+      "id": "PLANNER",
+      "purpose": "budgeted BFS and opt-in observed-edge epistemic frontier; returns routes, priorities and expansions",
+      "inputs": [
+        "start",
+        "goal",
+        "budget",
+        "WORLD_MODEL"
+      ],
+      "outputs": [
+        "plan",
+        "expansions"
+      ],
+      "state": [],
+      "learning_rule": "none",
+      "connections": [
+        "CONTROLLER",
+        "WORKSPACE"
+      ],
+      "read": [
+        "semantic"
+      ],
+      "write": [],
+      "update_frequency": "per decision needing a plan",
+      "observability": "trace.decision.compute",
+      "tests": [
+        "tests/test_modules.py"
+      ],
+      "failure_modes": [
+        "budget ignored",
+        "reads ground truth"
+      ]
+    },
+    {
+      "id": "SELF_MODEL",
+      "purpose": "evidence-derived capability estimates; predicts own success; rejects evidence-free claims",
+      "inputs": [
+        "episode outcomes",
+        "plan features"
+      ],
+      "outputs": [
+        "P(success)",
+        "self-claims with evidence ids"
+      ],
+      "state": [
+        "self_history",
+        "self_model"
+      ],
+      "learning_rule": "Beta counts per feature bin with evidence ids",
+      "connections": [
+        "CONTROLLER",
+        "LANGUAGE"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [
+        "self_history",
+        "self_model"
+      ],
+      "update_frequency": "per episode",
+      "observability": "C| records, audit",
+      "tests": [
+        "tests/test_modules.py"
+      ],
+      "failure_modes": [
+        "hard-coded claims",
+        "evidence-free claims",
+        "hallucinated capability"
+      ]
+    },
+    {
+      "id": "CONTROLLER",
+      "purpose": "compute allocation (RETRIEVE/COMPOSE/PLAN/VERIFY/ABSTAIN), bounded 2–4 skill chains with zero BFS, posterior gating at high failure cost",
+      "inputs": [
+        "workspace",
+        "self-model estimate",
+        "planner result"
+      ],
+      "outputs": [
+        "decision",
+        "compute used"
+      ],
+      "state": [],
+      "learning_rule": "none (uses SELF_MODEL estimates)",
+      "connections": [
+        "PLANNER",
+        "SELF_MODEL",
+        "WORKSPACE"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [],
+      "update_frequency": "per step / per episode",
+      "observability": "trace.decision",
+      "tests": [
+        "tests/test_upgrades.py"
+      ],
+      "failure_modes": [
+        "oracle leakage",
+        "compute not accounted"
+      ]
+    },
+    {
+      "id": "LEARNING",
+      "purpose": "development engine: experience -> prediction error -> credit -> episodic/belief/rule/skill updates; opt-in non-self argmax revision tests and stale skill invalidation",
+      "inputs": [
+        "transition outcome",
+        "prediction",
+        "episode result",
+        "experiment outcome"
+      ],
+      "outputs": [
+        "learning events"
+      ],
+      "state": [
+        "episodic",
+        "semantic",
+        "procedural"
+      ],
+      "learning_rule": "count update; Beta rule tests; skill reliability; Bayes MECH posterior",
+      "connections": [
+        "MEMORY",
+        "RULES",
+        "WORLD_MODEL",
+        "INQUIRY"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [
+        "episodic",
+        "semantic",
+        "procedural"
+      ],
+      "update_frequency": "per step / per episode",
+      "observability": "audit REASON codes with evidence ids",
+      "tests": [
+        "tests/test_modules.py",
+        "tests/test_loop.py"
+      ],
+      "failure_modes": [
+        "unattributed change",
+        "learning when disabled",
+        "evaluator data in update"
+      ]
+    },
+    {
+      "id": "INQUIRY",
+      "purpose": "MECH hypothesis posterior; experiment selection (EIG, random, heuristic)",
+      "inputs": [
+        "experiment outcomes"
+      ],
+      "outputs": [
+        "chosen experiment",
+        "posterior",
+        "MAP answer"
+      ],
+      "state": [],
+      "learning_rule": "exact Bayes over 15 hypotheses (via LEARNING)",
+      "connections": [
+        "LEARNING",
+        "CONTROLLER"
+      ],
+      "read": [
+        "semantic",
+        "episodic"
+      ],
+      "write": [],
+      "update_frequency": "per experiment",
+      "observability": "M| records, audit",
+      "tests": [
+        "tests/test_modules.py"
+      ],
+      "failure_modes": [
+        "answer access",
+        "EIG mis-computed"
+      ]
+    },
+    {
+      "id": "LANGUAGE",
+      "purpose": "closed-grammar interface: text -> internal query/goal -> grounded answer with provenance ids",
+      "inputs": [
+        "text"
+      ],
+      "outputs": [
+        "response {text, answer, evidence}",
+        "goal",
+        "claims"
+      ],
+      "state": [
+        "claims"
+      ],
+      "learning_rule": "none (user claims stored unverified)",
+      "connections": [
+        "WORLD_MODEL",
+        "MEMORY",
+        "SELF_MODEL",
+        "PLANNER",
+        "WORKSPACE"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [
+        "claims"
+      ],
+      "update_frequency": "per utterance",
+      "observability": "audit, response evidence",
+      "tests": [
+        "tests/test_language.py"
+      ],
+      "failure_modes": [
+        "detached answers",
+        "user claim overwrites evidence",
+        "unsupported claim asserted"
+      ]
+    },
+    {
+      "id": "OBSERVABILITY",
+      "purpose": "export trace/audit; inspect active component, workspace, goal, beliefs, uncertainty, retrieved memories, decisions, compute, learning, self-model changes",
+      "inputs": [
+        "kernel",
+        "store"
+      ],
+      "outputs": [
+        "snapshot dict",
+        "JSONL"
+      ],
+      "state": [],
+      "learning_rule": "none",
+      "connections": [
+        "KERNEL"
+      ],
+      "read": [
+        "*"
+      ],
+      "write": [],
+      "update_frequency": "on demand",
+      "observability": "self",
+      "tests": [
+        "tests/test_loop.py"
+      ],
+      "failure_modes": [
+        "missing fields"
+      ]
+    }
+  ]
+}

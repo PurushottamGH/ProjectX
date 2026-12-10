@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.scratch/
+.venv/
+*.egg-info/
+models/
+*.npz
+*.onnx
+asr_holdout.jsonl
+asr_confusion.json
+*.wav

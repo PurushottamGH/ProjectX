@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xaip-bridge"
+version = "32.1.1"
+description = "ProjectX v32.1.1 Ring 1 companion: INT8 + KV-cache native mind, workspace eyes, causal intent graph, epistemic ledger, and certified dual-brain sleep"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["xaip_bridge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+norecursedirs = [".git", ".scratch", "releases", "__pycache__", "*.egg-info"]
+addopts = "-q -p no:cacheprovider"
+markers = [
+    "slow: real training, GPU, or heavyweight integration",
+    "audio: requires real Piper/faster-whisper models (slower, excluded from the 15s core gate)",
+]
